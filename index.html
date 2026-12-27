@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NZ7cm1VJeLfJd0jZl8XjxXQHSoDHzLkM3YFfMLasMZo='; style-src 'unsafe-inline'; img-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#12675e"><title>タイムイズマネー v1.0 RC13</title><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-IPq6tPVnjFf/CPTVgpnIe2yXCBcsUukTinBTGUptCtA='; style-src 'unsafe-inline'; img-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#076fba"><title>タイムイズマネー v1.0 RC15</title><style>
 *{box-sizing:border-box} :root{--bg:#f4f7f8;--paper:#fff;--ink:#182b32;--sub:#60737b;--line:#dce5e7;--accent:#12675e;--soft:#e3f2ee;--red:#b52b41;--blue:#195da4}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif}body[data-theme=black]{--bg:#101820;--paper:#1b2631;--ink:#f0f4f6;--sub:#b4c2ca;--line:#3b4954;--accent:#75d7c0;--soft:#243e3b;--red:#ff8fa0;--blue:#91bcff}body[data-theme=green]{--bg:#edf4e9;--accent:#397341;--soft:#e0efdc}body[data-theme=blue]{--bg:#eef3fa;--accent:#23569e;--soft:#e0ebfa}header{background:var(--paper);border-bottom:1px solid var(--line);padding:15px max(16px,calc((100vw - 1060px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font-size:19px;margin:0;line-height:1.15}small,.muted{color:var(--sub);font-size:.82em}header small{letter-spacing:.14em}nav{display:flex;gap:6px;overflow:auto;padding:10px 16px;background:var(--paper);position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line);justify-content:center}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 14px;min-height:44px}button.active,.primary{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:700}body[data-theme=black] .primary,body[data-theme=black] button.active{color:#10231e}nav button{white-space:nowrap;flex-shrink:0;font-size:.9em}main{max-width:1060px;margin:auto;padding:20px 16px 80px}h2{font-size:1.4em;margin:0 0 14px}h3{font-size:1.05em;margin:0 0 12px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid .panel{margin:0}.number{font-size:clamp(22px,4vw,34px);font-weight:760;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3}.good{color:var(--accent)}.bad{color:var(--red)}.inc{color:var(--blue)}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.bar{height:10px;border-radius:20px;background:var(--line);overflow:hidden;margin:9px 0}.bar span{display:block;height:100%;background:var(--accent);border-radius:20px}.bar.over span{background:var(--red)}label{display:block;font-size:.9em;color:var(--sub);margin:0 0 12px}input,select,textarea{display:block;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:10px;margin-top:4px;min-height:44px}input[type=checkbox]{display:inline;width:auto;min-height:0;margin-right:8px}form .grid{gap:0 12px}.entry{border-top:1px solid var(--line);padding:12px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}.entry:first-of-type{border-top:0}.entry strong{overflow-wrap:anywhere}.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{padding:6px 10px;min-height:36px;font-size:.85em}.empty{color:var(--sub);padding:16px 0}.notice{background:var(--soft);border-radius:10px;padding:12px;margin:10px 0}.tab{display:none}.tab.active{display:block}.danger{color:var(--red)}.hide-money .money{filter:blur(7px);user-select:none}.full{width:100%}.sectiongap{margin-top:16px}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);border-radius:12px;padding:12px 20px;z-index:8;max-width:90%;display:none}.chartrow{display:grid;grid-template-columns:90px 1fr auto;gap:10px;align-items:center;margin:9px 0}.chartrow .bar{margin:0} @media(max-width:680px){nav{justify-content:flex-start}main{padding:14px 12px 60px}.panel{padding:14px}.grid{gap:9px}header{padding:12px}h1{font-size:17px}.entry{align-items:flex-start}.number{font-size:24px}.chartrow{grid-template-columns:75px 1fr auto;font-size:.85em}}@media(max-width:350px){.grid{grid-template-columns:1fr}}
 [hidden]{display:none!important}.calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.calhead{text-align:center;font-size:.8em;color:var(--sub)}.calday{min-width:0;min-height:88px;padding:5px 3px;text-align:left;display:flex;flex-direction:column;gap:2px;font-size:clamp(9px,1.6vw,13px);border-radius:6px;overflow-wrap:anywhere}.calday.selected{border:2px solid var(--accent);background:var(--soft)}.calday.today strong{color:var(--accent);text-decoration:underline}.calday .calnum{font-size:1.15em}.calday .calnote{color:var(--sub);font-size:.9em}.calday span{line-height:1.2}.piechart{width:min(160px,45vw);aspect-ratio:1;border-radius:50%;margin:10px auto}.comparetable{width:100%;border-collapse:collapse;font-size:.9em}.comparetable th,.comparetable td{border-bottom:1px solid var(--line);text-align:right;padding:8px 3px;overflow-wrap:anywhere}.comparetable th:first-child,.comparetable td:first-child{text-align:left}.trendchart{width:100%;max-height:230px}.chartlegend{display:flex;gap:12px;flex-wrap:wrap;font-size:.8em;color:var(--sub)}.analysisgrid .panel{padding:10px}.tiny{font-size:.78em}@media(max-width:420px){.calday{min-height:74px;padding:4px 2px}.calgrid{gap:2px}.calday .money{font-size:9px}.comparetable{font-size:.78em}.chartrow{grid-template-columns:65px minmax(0,1fr) auto;font-size:.82em}}  .bookControls04{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:stretch}.bookControls04 select{margin:0;min-width:0}.bookControls04 button{white-space:nowrap}.bookHeading04{margin-bottom:14px}.bookHeading04 h2{margin:0}.batchrow{border-bottom:1px solid var(--line);padding:8px 0}.batchrow input,.batchrow select{min-width:0}.catmark{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.favgrid{display:flex;flex-wrap:wrap;gap:6px}.favgrid button{overflow-wrap:anywhere;max-width:100%}body[data-font="small"]{font-size:14px}body[data-font="large"]{font-size:19px}body[data-font="large"] .number{font-size:clamp(25px,5vw,40px)}.homeblock{margin:0 0 14px;min-width:0}.homeblock>.panel{margin-top:0}.customrow{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0}.customrow label{flex:1;margin:0;overflow-wrap:anywhere}.customrow button{padding:6px 12px}.reporttable{width:100%;border-collapse:collapse;table-layout:fixed}.reporttable td,.reporttable th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:right;overflow-wrap:anywhere}.reporttable td:first-child,.reporttable th:first-child{text-align:left}.reporttable th{font-size:.85em}.reportprint{overflow-wrap:anywhere}@media print{body{background:white!important;color:black!important;font-size:12px!important}header,nav,#toast,main>.tab:not(#reports),#reports>.no-print{display:none!important}main{padding:0;max-width:none}#reports{display:block!important}#reportResult .panel{border:0;padding:4px;margin:0;break-inside:avoid;background:white!important;color:black!important}#reportResult .money{filter:none!important;color:black!important}#reportResult .muted{color:#444!important}}#lock07{max-width:440px;margin:8vh auto 0;padding:20px 16px}.vault-locked>header,.vault-locked>nav,.vault-locked>main,.vault-locked>#toast{display:none!important}.vault-locked{background:var(--bg)}@media print{.vault-locked #reports{display:none!important}.vault-locked #lock07{display:block!important}}.receipt08 img{display:block;max-width:100%;max-height:230px;object-fit:contain;margin:8px 0;border-radius:6px}.hide-money .receipt08 img,.hide-money svg,.hide-money canvas{visibility:hidden}.receipt08{margin:10px 0}.backup08{margin:8px 0}.csv08 textarea{width:100%}.hide-money .amount-sensitive08{filter:blur(7px);user-select:none} 
 #calDetail .entry>*{min-width:0;overflow-wrap:anywhere}
@@ -611,14 +611,6 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
 .compact12 .logo12,.compact12 #more12[aria-expanded=true]{color:var(--accent)}
 .compact12 #more12[aria-expanded=true]{background:var(--soft)}
 .hide-money.compact12 header svg,.hide-money #simple12 svg,.hide-money #details12>summary svg{visibility:visible}
-.compact12 #nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:0;justify-content:center;overflow:visible;padding:0 max(6px,calc((100vw - 700px)/2));background:var(--paper)}
-.compact12 #nav button{margin:0;border-radius:0;background:none;border:none;min-height:45px;font-size:clamp(13px,3.65vw,16px);color:var(--sub);padding:7px 0;position:relative}
-.compact12 #nav button.active,.compact12 #nav button:hover{color:var(--accent)}
-.compact12 #nav button.active:after{content:"";position:absolute;inset:auto 15% -1px;height:3px;border-radius:3px;background:var(--accent)}
-.compact12 #nav:not(.menuOpen12) button:nth-child(n+5){display:none}
-.compact12 #nav.menuOpen12{box-shadow:0 9px 17px #112d4110}
-.compact12 #nav.menuOpen12 button:nth-child(n+5){border-top:1px solid var(--line);font-size:clamp(12px,3.3vw,15px);color:var(--ink);white-space:normal;padding:10px 2px}
-.compact12 #nav button:active{background:var(--soft)}
 .compact12>main{padding:clamp(14px,3.8vw,34px) clamp(10px,3vw,18px) calc(44px + env(safe-area-inset-bottom,0px))}
 #simple12,#details12>summary{max-width:660px;margin:0 auto}
 #simple12{background:var(--paper);border-radius:24px;overflow:hidden;box-shadow:0 6px 28px #102e4109,0 1px 3px #102e4109;padding-bottom:22px;scroll-margin-top:60px;text-align:center;--side12:clamp(15px,4vw,30px)}
@@ -727,37 +719,237 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
 }
 }
 
-</style><link rel="icon" href="data:,"></head><body class="vault-locked"><header><div><svg class="logo12" width="27" height="27" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M14 7.5V14l4.8 2.8"/></svg><small>TIME IS MONEY · v1.0 RC13</small><h1>タイムイズマネー</h1></div><div class="actions"><button id="lockHeader07" hidden>ロック</button><button id="privacy" aria-label="金額の表示切り替え">金額を隠す</button><button type="button" id="more12" aria-expanded="false" aria-label="その他のメニュー" aria-controls="nav" title="その他のメニュー"><svg width="23" height="23" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header><div hidden class="notice" id="saveAlert02" role="alert"><p id="saveWarning02"></p><div class="actions"><button type="button" id="saveAgain02">保存を再試行</button><button type="button" id="saveRescue02">バックアップへ</button><button type="button" id="saveReload02">再読み込み</button></div></div><nav id="nav" aria-label="メインメニュー"></nav><main>
+
+/* RC14 — a single daily view, with progressive disclosure for the ledger. */
+@media screen{
+body{--top14:env(safe-area-inset-top,0px);--bottom14:env(safe-area-inset-bottom,0px);--head14:64px;--gap14:max(14px,calc((100vw - 800px)/2));--ocean14:#076fba;--lagoon14:#008185;--glow14:#35cdc1}
+body[data-theme=green]{--ocean14:#18694e;--lagoon14:#34794b;--glow14:#78d9a0}
+body[data-theme=blue]{--ocean14:#264b9b;--lagoon14:#096eb5;--glow14:#55c3ec}
+body[data-theme=black]{--ocean14:#101d34;--lagoon14:#123c46;--glow14:#23938d}
+body>header,body.compact12>header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4px;padding:var(--top14) max(var(--gap14),env(safe-area-inset-right)) 0 max(var(--gap14),env(safe-area-inset-left));min-height:calc(var(--head14) + var(--top14));border:none;background:var(--paper)}
+#brand14{display:flex;align-items:center;gap:7px}
+body header small,header #privacy span,#brand14 h1,#brand14 .logo12,.compact12:not(.input14) #goHome14{display:none}
+#brand14 h1{font-size:clamp(15px,4vw,18px);font-weight:620;letter-spacing:.045em}
+.compact12:not(.input14) #brand14 :is(h1,.logo12){display:block;color:inherit}
+#brand14 .logo12{width:22px;height:22px}
+body header .actions{margin:0;justify-self:end;display:flex;align-items:center;gap:0;flex-wrap:nowrap}
+body header button,body.compact12 header button{display:flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;border:0;background:none;color:inherit;padding:4px;border-radius:50%}
+header #goHome14{font-size:.97em;font-weight:600;border-radius:12px;padding-inline:12px}
+header #lockHeader07{font-size:.8em;white-space:nowrap;border-radius:8px}
+header #more12{justify-self:start}
+header #privacy svg{display:block}
+body button:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+body.hide-money:not(.covered02) header svg,body.hide-money:not(.covered02) #nav svg{visibility:visible}
+body.menu14>main{display:none}
+body.menu14>header{color:var(--ink);background:var(--paper);border-bottom:1px solid var(--line)}
+body.menu14 #more12{background:var(--soft);color:var(--accent)}
+body.menu14 #more12 path{d:path('M5 5l14 14 M5 19L19 5')}
+body #nav{position:static;display:block;max-width:520px;margin:14px auto 0;background:none;padding:0 16px calc(25px + var(--bottom14));border:0}
+body #nav button,body #nav #moreLinks14 summary{margin:0;width:100%;display:flex;align-items:center;text-align:left;gap:15px;font:inherit;min-height:56px;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 14px;background:var(--paper);color:var(--ink);white-space:normal;cursor:pointer}
+body #nav button svg{color:var(--sub)}
+body #nav button:after,body.compact12 #nav button.active:after{content:"";display:block;position:static;flex:none;width:7px;height:7px;margin-left:auto;margin-right:3px;transform:rotate(45deg);background:transparent;border-top:1.8px solid var(--sub);border-right:1.8px solid var(--sub)}
+body #nav button:first-of-type{border-radius:16px 16px 0 0}
+body #nav button:last-of-type{border-radius:0 0 16px 16px;border:0}
+body #nav button:is(.active,:active),body #nav button.active svg{color:var(--accent);font-weight:650;background:var(--soft)}
+body #nav #moreLinks14{margin-top:12px}
+body #nav #moreLinks14 summary{border-radius:16px;color:var(--accent);font-weight:620;border:0}
+body #nav #moreLinks14[open] summary{border-radius:16px 16px 0 0;border-bottom:1px solid var(--line)}
+body #nav #moreLinks14 button{min-height:50px;font-size:.95em;padding-inline:20px}
+body #nav #moreLinks14 button:first-of-type{border-radius:0}
+body #nav #moreLinks14 summary:before{content:"•••";letter-spacing:2px;font-size:1em}
+body #nav #moreLinks14 summary:after,.fold14>summary:after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;margin:0 4px 4px auto;transform:rotate(45deg)}
+body #nav #moreLinks14[open] summary:after,.fold14[open]>summary:after{transform:rotate(225deg);margin-block:5px 0}
+body>main,body.compact12>main{padding:18px max(12px,env(safe-area-inset-right)) calc(48px + var(--bottom14)) max(12px,env(safe-area-inset-left))}
+body.compact12:not(.menu14,.vault-locked,.input14){
+ color:#fff;
+ background:linear-gradient(162deg,var(--ocean14) 0%,var(--lagoon14) 78%,var(--glow14) 138%);min-height:100vh;min-height:100svh;
+}
+.compact12:not(.menu14,.input14) header{background:none}
+.compact12:not(.menu14,.input14) header button:active{background:#ffffff30}
+.compact12:not(.menu14,.input14) #saveAlert02{color:var(--ink);background:var(--paper)}
+body.compact12:not(.input14)>main{padding:0;max-width:none}
+#simple12{display:flex;align-items:center;justify-content:center;flex-direction:column;background:none;box-shadow:none;border:0;border-radius:0;padding:0 max(10px,env(safe-area-inset-right)) var(--bottom14) max(10px,env(safe-area-inset-left));max-width:none;min-height:calc(100vh - var(--head14) - var(--top14));min-height:calc(100svh - var(--head14) - var(--top14));overflow:visible;gap:clamp(36px,7vh,80px);isolation:isolate;position:relative}
+#simple12 .overview12{width:100%;position:static;isolation:auto;background:none;padding:0;color:inherit}
+#simple12 .bar12{min-height:0;margin:0 auto 8px}
+#date12{font-weight:500;letter-spacing:.08em;font-size:.92em;opacity:.9}
+#title12{font-size:1.15em;font-weight:550;letter-spacing:.11em;margin:0 0 6px}
+#simple12 .over12 #title12{display:inline-block;border-radius:24px;background:#76291b;color:white;font-size:.94em;padding:6px 16px}
+#simple12 #amountButton12{font-size:clamp(50px,15vw,92px);font-weight:600;letter-spacing:-.045em;line-height:1.24;color:inherit}
+#simple12 #amountButton12[data-size=md]{font-size:clamp(38px,11.9vw,86px)}
+#simple12 #amountButton12[data-size=lg]{font-size:clamp(30px,9.5vw,70px)}
+#simple12 #amountButton12[data-size=xl]{font-size:clamp(23px,7.3vw,60px)}
+#simple12 #amountButton12[data-size=max]{font-size:clamp(16px,5.3vw,50px)}
+#simple12 #sub12{margin-top:8px}
+#simple12 #editBudget12{display:none}
+#simple12 .error14 #editBudget12{display:block;position:static;border:1px solid #ffffff70;padding:4px 18px}
+#simple12 #start12{margin-top:24px;color:#08577c;letter-spacing:.015em;min-height:48px;padding-inline:24px}
+#simple12 .waves12{position:absolute;left:0;bottom:0;width:100%;height:clamp(60px,14vh,160px);opacity:.52;pointer-events:none}
+#simple12 .waves12 path:last-child{fill:#ffffff12}
+#simple12 .todayActionsRC{margin:0;gap:clamp(62px,21vw,132px)}
+#simple12 .todayActionsRC button{color:inherit;font-size:1em;letter-spacing:.12em;font-weight:550;gap:10px}
+#simple12 .todayActionsRC button>svg{padding:20%;width:clamp(76px,20vw,96px);height:clamp(76px,20vw,96px);border:1.6px solid #ffffffd9;background:#ffffff10;box-shadow:none;color:white}
+#simple12 .todayActionsRC button:active>svg{background:#ffffff30}
+#simple12 #forecast12{margin:0 auto;max-width:460px;width:100%;gap:0;padding:0;border:none;align-items:end;position:relative}
+#simple12 #forecast12>*{background:none;border:0;color:inherit;padding:0 1px;gap:5px}
+#simple12 #forecast12:not(.bars14,.stack12)>:last-child{border-left:1px solid #ffffff45}
+#simple12 #forecast12 .dayText12{color:inherit;font-size:.88em;font-weight:500}
+#simple12 #forecast12 strong{font-size:clamp(16px,4.55vw,22px);font-weight:600;letter-spacing:-.025em}
+#simple12 #forecast12 strong.bad{color:#fff0be}
+#simple12 #forecast12.bars14:not(.stack12){grid-template-columns:repeat(3,minmax(0,1fr))}
+#simple12 #forecast12.stack12 .bar14{display:none}
+#simple12 #forecast12.stack12{max-width:380px;gap:0;padding-inline:12px}
+#simple12 #forecast12.stack12>*{min-height:38px}
+#forecast12 .bar14{position:relative;height:clamp(45px,9vh,94px);width:clamp(33px,10vw,48px);margin-bottom:6px}
+#forecast12 .bar14 i{display:block;position:absolute;background:repeating-linear-gradient(to top,#ffffffc9 0 5px,transparent 5px 7px);left:0;right:0;border-radius:3px}
+#forecast12>:first-child .bar14 i{background:repeating-linear-gradient(to top,#fff 0 5px,transparent 5px 7px)}
+#forecast12 .bar14 b{position:absolute;left:-5%;right:-5%;height:1px;background:#ffffff75}
+#simple12 #caption12{margin:calc(-1 * clamp(36px,7vh,80px) + 12px) 0 0;color:inherit;opacity:.85;font-size:.78em;letter-spacing:.04em}
+body.hide-money #simple12 #forecast12 .bar14{visibility:hidden}
+body.hide-money #forecast12 .money:before{color:#fff}
+body.covered02 *{visibility:hidden!important}
+body.compact12.input14{background:var(--paper)}
+body.input14 #simple12{display:block;min-height:0;max-width:480px;padding:0}
+body.input14 #simple12>:not(#quickFormRC){display:none}
+#simple12 #quickFormRC{margin:0 auto;border:0;padding:0 8px;color:var(--ink)}
+#quickFormRC .quickFieldsRC{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+#quickFormRC .quickFieldsRC>label:first-child{text-align:center;color:var(--sub);font-size:1.06em}
+#simple12 #quickAmountRC{background:none;border:0;box-shadow:none;border-radius:0;border-bottom:1.5px solid var(--line);padding:0 0 .15em;height:1.8em;font-weight:570;text-align:center;font-size:clamp(28px,10vw,44px);margin-top:10px;line-height:1.35}
+#simple12 #quickAmountRC:focus{outline:none;border-color:var(--accent)}
+#simple12 #quickFormRC .quickInner11{grid-template-columns:minmax(0,1fr) auto}
+#simple12 #quickFormRC #quickDesc11{padding:15px 0}
+#quickFormRC .quickFootRC{margin-top:18px;grid-template-columns:1fr 1.35fr}
+#quickFormRC .quickFootRC button{height:auto;min-height:50px}
+#quickFormRC[data-kind=expense] #quickSaveRC{background:var(--red);border-color:var(--red)}
+#quickFormRC[data-kind=income] #quickSaveRC{background:var(--blue);border-color:var(--blue)}
+#budget,#settings,#records,#entry{max-width:760px;margin:auto}
+#settings{max-width:580px}
+#setup12{padding:0 0 14px;border:0;background:var(--paper);border-radius:18px;margin:14px 0}
+#setup12 .starterTop11{background:none;padding:18px 10px 10px}
+#setup12 .startInputs11{padding:10px 14px;background:none;border:0}
+#setup12 .starterTop11:has(#starterDaily11:empty){display:none}
+.when14 summary{color:var(--accent);font-size:.9em;padding:11px 0 14px;cursor:pointer}
+.when14 .when11{margin-top:5px}
+#budget .fold14,#settings .fold14,#entry .fold14{margin:0 auto 10px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.fold14>summary{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:56px;padding:12px 18px;color:var(--ink);font-weight:560;list-style:none}
+.fold14>summary::-webkit-details-marker,.record14>summary::-webkit-details-marker,#moreLinks14 summary::-webkit-details-marker{display:none}
+.fold14>.panel,.fold14>#timeline11>.panel,.fold14>#trend10>.panel{border:none;background:none;margin:0;padding-top:4px}
+#records #sums14>summary{cursor:pointer;color:var(--accent);font-weight:600;padding:10px 0;min-height:44px}
+#recordList{margin-top:8px}
+.record14{border-top:1px solid var(--line);padding:0}
+.record14>summary{cursor:pointer;list-style:none;min-height:60px;display:grid;grid-template-columns:minmax(0,1fr) auto 10px;gap:9px;align-items:center;padding:12px 0}
+.record14>summary:after{content:"";width:6px;height:6px;border-bottom:1.6px solid var(--sub);border-right:1.6px solid var(--sub);transform:rotate(45deg)}
+.record14[open]>summary:after{transform:rotate(225deg)}
+.record14>summary>div{overflow-wrap:anywhere;min-width:0}
+.record14>summary>div:nth-child(2){text-align:right;max-width:42vw;font-variant-numeric:tabular-nums}
+.record14:not([open]) .muted{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.record14 .actions{margin:2px 0 14px}
+.record14 .actions button{min-height:42px;padding:7px 11px}
+@media(max-width:430px){
+ body{--gap14:9px;--head14:58px}
+ body:has(#lockHeader07:not([hidden])) #brand14 .logo12{display:none}
+ body:has(#lockHeader07:not([hidden])) #brand14 h1{font-size:14px;letter-spacing:0}
+ #brand14{gap:5px}
+}
+@media(max-height:690px){
+ body{--head14:50px}
+ #simple12{gap:26px;padding-block:12px calc(18px + var(--bottom14))}
+ #simple12 #caption12{margin-top:-18px}
+ #simple12 .todayActionsRC button>svg{height:66px;width:66px}
+ #simple12 .todayActionsRC button{gap:5px}
+ #simple12 .bar14{height:44px}
+ #simple12 #start12{margin-top:15px}
+}
+@media(max-height:520px) and (min-width:530px){
+ body{--head14:46px}
+ #simple12{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 20px;align-content:center;align-items:center;justify-items:center;padding:8px max(16px,env(safe-area-inset-right)) calc(10px + var(--bottom14)) max(16px,env(safe-area-inset-left))}
+ #simple12 .overview12{grid-column:1;grid-row:1/4;min-height:0}
+ #simple12 .bar12{margin-bottom:3px}
+ #simple12 .todayActionsRC{padding:0;grid-column:2;grid-row:1;gap:52px}
+ #simple12 .todayActionsRC button{font-size:.9em}
+ #simple12 .todayActionsRC button>svg{width:55px;height:55px}
+ #simple12 #forecast12{grid-column:2;grid-row:2}
+ #simple12 #caption12{grid-column:2;grid-row:3;margin:0}
+ #simple12 #forecast12 .dayText12{font-size:.78em}
+ #simple12 #forecast12 strong{font-size:clamp(13px,2vw,18px)}
+ #simple12 #amountButton12{font-size:clamp(32px,7vw,64px)}
+ #simple12 #amountButton12[data-size=md]{font-size:5.6vw}
+ #simple12 #amountButton12[data-size=lg]{font-size:4.2vw}
+ #simple12 #amountButton12[data-size=xl]{font-size:3.2vw}
+ #simple12 #amountButton12[data-size=max]{font-size:2.3vw}
+ #simple12 #forecast12.stack12>*{min-height:34px}
+ #simple12 .waves12{display:block}
+}
+@media(max-height:365px) and (min-width:530px){
+ #simple12 .bar14{height:30px}
+ #simple12 .todayActionsRC button>svg{width:48px;height:48px}
+ #simple12{row-gap:6px}
+}
+}
+@media screen{
+ body header #more12{display:grid;place-items:center}
+ body #nav #moreLinks14>summary:before{display:block;white-space:nowrap}
+ #budget details.fold14>summary{padding:12px 16px;color:var(--ink);font-size:1em}
+ #spreadList10>.panel{border:0;margin:0}
+ #spreadList10>.panel>h3{display:none}
+ #setup12:not([hidden])~.fold14:has(#spreadList10:empty){display:none}
+ .compact12.menu14 #more12{border-radius:50%}
+}
+@media screen{
+ #allEdit14{display:none}
+ #planBox10.basic14{max-width:520px;margin:0 auto 14px}
+ #planBox10.basic14>p,#planBox10.basic14 .planLayout10>div:first-child>fieldset:first-child,#planBox10.basic14 .planLayout10>div:last-child>fieldset:nth-child(2),#planBox10.basic14 .step10 :is(legend,.muted,.check10,.planLine10 details,.lineBody10 button,.lineBody10 .itemName10,.lineTitle10 button),#planBox10.basic14 #preview10>:is(.row,.total10,.moneyRow10,small){display:none}
+ #planBox10.basic14 .planLayout10{display:block}
+ #planBox10.basic14 .step10{border:0;margin:0;padding:0}
+ #planBox10.basic14 .planLayout10>div:first-child .step10:nth-child(2){display:grid;align-items:center;grid-template-columns:1fr minmax(0,1.45fr);gap:4px}
+ #planBox10.basic14 .lineTitle10{margin:0}
+ #planBox10.basic14 .lineTitle10 b:after{content:" (円)";font-size:.85em}
+ #planBox10.basic14 .step10 .grid{display:grid;grid-template-columns:minmax(0,1fr);margin-top:6px}
+ #planBox10.basic14 .step10 .grid label{display:grid;grid-template-columns:1fr minmax(0,1.45fr);align-items:center;gap:4px;margin:0 0 8px;font-size:.9em}
+ #planBox10.basic14 .step10 .grid :is(input,select){margin:0}
+ #planBox10.basic14 .lineBody10{display:block}
+ #planBox10.basic14 input{text-align:right}
+ #planBox10.basic14 #allEdit14{display:block;background:none;border:none;color:var(--accent);margin:0 auto 8px;padding:6px;font-weight:600}
+ #planBox10.basic14 .title10{margin-bottom:15px}
+ #budget #timeline11 h3,#budget #trend10 #trTitle10{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #budget #timeline11 .row:has(#tlTitle11){justify-content:end}
+ #budget #planOverview10 .cycleTotals10>div strong{overflow-wrap:anywhere;max-width:100%}
+ #budget .fold14:has(>#spreadList10){margin-top:10px}
+ #budget #starter11 .starterTop11{padding-bottom:3px}
+ #autoArea10 #setup12 .when14:not([open]) summary{font-size:.87em;color:var(--sub);padding:7px 0 13px;font-weight:500}
+ #settings .fold14 .customrow{overflow-wrap:anywhere}
+ body{-webkit-tap-highlight-color:transparent}
+ #simple12 #forecast12.bars14.stack12 button{width:100%}
+ body.hide-money #simple12 #forecast12.bars14{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+ body.hide-money #simple12 #forecast12.bars14 .bar14{display:none}
+ body.hide-money #simple12 #forecast12.bars14 button{flex-direction:column}
+ body.hide-money #simple12 #forecast12 .money,body.hide-money #amountButton12 .money{display:block;font-size:0!important;width:auto;white-space:nowrap}
+ body.hide-money #simple12 #forecast12 .money:before,body.hide-money #amountButton12 .money:before{position:static;display:block;letter-spacing:.1em;color:white;font-size:20px}
+ body.hide-money #amountButton12 .money:before{font-size:54px}
+ body.menu14 #nav button>small{font-size:.78em;flex:1}
+ body.menu14 #nav button svg{flex:none}
+ #budget #autoArea10>div.panel:has(>#guide10){padding:5px 16px}
+}
+@media screen{
+ body:not(.compact12)>header,body.menu14>header{position:sticky;top:0;z-index:5;box-shadow:0 1px 0 var(--line)}
+ html:has(body:not(.compact12)){scroll-padding-top:calc(65px + env(safe-area-inset-top,0px))}
+ #simple12 #quickAmountRC.long14{font-size:clamp(24px,7vw,38px);height:2.1em}
+ #setup12 .startInputs11 .starterTop11{padding:5px 4px 15px}
+ #setup12 .startInputs11 #starterDaily11{font-size:1.55em}
+ #setup12 .startInputs11 #starterCaption11{font-size:.8em;margin-top:5px}
+ #setup12 #starter11 select,#setup12 #starter11 input{font-size:16px}
+ #setup12 #starter11 #quickUnit11{font-size:16px}
+}
+</style><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png"></head><body class="vault-locked"><header><button type="button" id="more12" aria-expanded="false" aria-label="メニュー" aria-controls="nav" title="メニュー"><svg width="23" height="23" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><div id="brand14"><svg class="logo12" width="27" height="27" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M14 7.5V14l4.8 2.8"/></svg><small>TIME IS MONEY · v1.0 RC15</small><h1>タイムイズマネー</h1><button type="button" id="goHome14" aria-label="ホームへ戻る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-8 9 8v11h-6v-8H9v8H3z"/></svg>ホーム</button></div><div class="actions"><button id="lockHeader07" hidden>ロック</button><button id="privacy" aria-label="金額の表示切り替え">金額を隠す</button></div></header><div hidden class="notice" id="saveAlert02" role="alert"><p id="saveWarning02"></p><div class="actions"><button type="button" id="saveAgain02">保存を再試行</button><button type="button" id="saveRescue02">バックアップへ</button><button type="button" id="saveReload02">再読み込み</button></div></div><nav hidden id="nav" aria-label="メインメニュー"></nav><main>
 <section id="home" class="tab">
 <section id="simple12" aria-labelledby="title12">
  <div class="overview12" id="overview12">
-  <div class="bar12"><time id="date12"></time><button type="button" id="editBudget12" aria-label="予算設定" title="予算設定"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4.7-1.1L20 7.6a2.2 2.2 0 0 0 0-3.1l-.5-.5a2.2 2.2 0 0 0-3.1 0L5 15.4 4 20zm10.1-13.7 3.6 3.6"/></svg></button></div>
+  <div class="bar12"><time id="date12"></time><button type="button" id="editBudget12" aria-label="予算設定" title="予算設定"></button></div>
   <h2 id="title12">今日使えるお金</h2>
   <div id="amount12" role="status" aria-live="polite" aria-atomic="true"></div>
   <div id="sub12" hidden></div>
-  <button type="button" id="start12" hidden aria-controls="setup12" aria-expanded="false">予算を設定する <span aria-hidden="true">›</span></button>
+  <button type="button" id="start12" hidden aria-controls="budget">予算を設定する <span aria-hidden="true">›</span></button>
   <svg class="waves12" viewBox="0 0 500 65" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" opacity=".10" d="M0 9C130 4 204 73 500 6V65H0Z"/><path fill="currentColor" opacity=".13" d="M0 34C155 65 338 0 500 24V65H0Z"/><path fill="var(--paper)" d="M0 27C133 56 255 68 500 28V65H0Z"/></svg>
  </div>
- <div id="setup12" hidden><div id="starter11" hidden>
- <form id="starterForm11" autocomplete="off">
-  <div class="starterTop11">
-   <div class="starterName11"><span class="startMark11" aria-hidden="true"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="18" r="14.6"/><path d="M18 8v10l7 4M4 18h2m24 0h2M18 31v1"/></svg></span>毎日の予算</div>
-   <div class="startPrompt11" id="starterLabel11">1日いくら使えますか？</div>
-   <div id="starterDaily11" aria-live="polite"></div>
-   <div id="starterCaption11">1カ月分を入力すると、ここに1日分が表示されます。</div>
-  </div>
-  <div class="startInputs11">
-   <div class="starterLine11"><label for="baseIn11"><span class="sign11 in11" aria-hidden="true">＋</span>固定収入</label><div><input id="baseIn11" type="number" inputmode="numeric" placeholder="給与など" min="0" max="999999999999" step="1" required><span>円</span></div></div>
-   <div class="starterLine11"><label for="baseOut11"><span class="sign11 out11" aria-hidden="true">−</span>固定費</label><div><input id="baseOut11" type="number" inputmode="numeric" placeholder="家賃など" min="0" max="999999999999" step="1"><span>円</span></div></div>
-   <div class="starterLine11"><label for="baseSave11"><span class="sign11 hold11" aria-hidden="true">−</span>先取り貯金</label><div><input id="baseSave11" type="number" inputmode="numeric" placeholder="0" min="0" max="999999999999" step="1"><select aria-label="貯金の単位" id="quickUnit11"><option value="yen">円</option><option value="gross">％</option></select></div></div>
-   <div class="starterLine11 when11"><label for="begin11">計算開始日</label><select id="begin11"><option value="today">今日から1カ月</option><option value="first">今月1日から</option></select></div>
-   <div class="muted" id="starterHint11"></div>
-   <button class="primary" type="submit" id="startNow11">この予算で始める</button>
-   <button type="button" id="setupJump10">給料日・定期収支などを詳しく設定　›</button>
-  </div>
- </form>
-</div>
-</div>
  <div class="todayActionsRC">
   <button id="quickExpenseRC" type="button" aria-label="支出を入力" aria-controls="quickFormRC" aria-expanded="false"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>支出</button>
   <button id="quickIncomeRC" type="button" aria-label="収入を入力" aria-controls="quickFormRC" aria-expanded="false"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>収入</button>
@@ -767,29 +959,30 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
    <label><span id="quickLabelRC">支出額（円）</span><input id="quickAmountRC" type="number" inputmode="numeric" min="1" max="999999999999" step="1" placeholder="0" enterkeyhint="done" required></label>
    <label>カテゴリー<select id="quickCategoryRC" required></select></label>
   </div>
-  <details id="quickExtra11"><summary id="quickDesc11">今日 ・ メモを追加</summary>
+  <details id="quickExtra11"><summary id="quickDesc11">日付・メモ・詳細</summary>
    <div class="quickInner11">
     <label>記録日<input id="whenQuick11" type="date" required></label>
     <button type="button" id="yesterday11">昨日</button>
     <label>メモ<input id="memoQuick11" type="text" maxlength="200" placeholder="品名など（任意）"></label>
    </div>
-  </details>
   <div class="quickExtras10">
    <label id="quickFixedRow10" class="check10" hidden><input id="quickFixed10" type="checkbox">固定額に計上済み</label>
    <button type="button" id="quickSplit11" hidden>日割り</button>
    <button id="quickMore10" type="button">詳細入力へ</button>
   </div>
+  </details>
   <div class="quickFootRC">
    <button id="quickCancelRC" type="button">キャンセル</button>
    <button id="quickSaveRC" type="submit" class="primary">支出を保存</button>
   </div>
  </form>
  
- <div id="forecast12" hidden></div>
- <p class="caption12" id="caption12" hidden>これから支出がない場合の見込み</p>
+ <div id="forecast12" role="group" aria-label="追加の支出がない場合の見込み" hidden></div>
+ <p class="caption12" id="caption12" hidden>追加の支出がない場合</p>
 </section>
-<details id="details12">
- <summary><span>予算の内訳・月別の家計</span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary>
+</section>
+<section id="facts14" class="tab"><div id="details12">
+ <h2>予算の内訳</h2>
  <section class="panel todayRC" aria-labelledby="todayTitleRC"><div id="hero10" hidden></div>
 
  <div class="todayHeadRC">
@@ -809,7 +1002,7 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
 
 </section>
 <div class="row"><h2>月別の家計</h2><div class="actions"><button id="prev" aria-label="前月">‹</button><strong id="period"></strong><button id="next" aria-label="翌月">›</button><button id="today">今月</button></div></div><div id="dashboard"></div>
-</details>
+</div>
 </section>
 <section id="entry" class="tab"><h2>収支入力</h2><div class="panel"><h3>お気に入り</h3><div id="favList" class="favgrid"></div><div class="actions"><button id="favSave">入力内容をお気に入りに保存</button><button id="favManage">お気に入り管理</button><button id="batchOpen">一括入力</button></div></div><div class="panel"><form id="entryForm" autocomplete="off"><div class="row"><button type="button" id="entryMode06">詳細入力を表示</button></div><input type="hidden" id="eid"><div class="grid"><label>種類<select id="etype"><option value="expense">支出</option><option value="income">収入</option></select></label><label>状態<select id="estatus"><option value="actual">確定</option><option value="planned">予定</option></select></label><label>金額（円）<input id="amount" type="number" min="1" max="999999999999" step="1" inputmode="numeric" required></label><label>カテゴリー<select id="category"></select></label><label>日付<input id="edate" type="date" required></label><label>メモ・内容<textarea id="memo" rows="2" maxlength="200"></textarea></label><label>店舗名（任意）<input id="store" maxlength="120"></label></div><label>年間支出との紐付け（任意）<select id="eannual"><option value="">なし</option></select></label><label><input type="checkbox" id="exclude">予算対象外（支出のみ）</label><label id="fixedEntryRow10" class="check10" hidden><input type="checkbox" id="fixedEntry10">固定額に計上済み（自動日割りから除外）</label><div id="spreadBox10" hidden>
  <label class="spreadToggle10"><input id="spreadOn10" type="checkbox" aria-controls="spreadFields10">毎日の予算に日割りで反映</label>
@@ -829,15 +1022,36 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
 </div>
 
 <div class="receipt08" id="receiptBox08" hidden><label>レシート画像（任意）<input id="receiptFile08" type="file" accept="image/jpeg,image/png,image/webp"></label><small class="muted">JPEG・PNG・WebP。画像を縮小して端末内に保存します（全家計簿合計 約900KBまで）。</small><img id="receiptPreview08" alt="レシート画像" hidden><button id="receiptRemove08" type="button" hidden>画像を外す</button></div><div class="row"><button type="button" id="clearEntry">入力をクリア</button><button class="primary" type="submit">保存する</button></div></form></div></section>
-<section id="records" class="tab"><h2>収支記録</h2><div class="panel"><details id="recordFiltersRC"><summary>絞り込み・並べ替え<span id="filterNoteRC"></span></summary><div class="grid sectiongap"><label>開始日<input id="from" type="date"></label><label>終了日<input id="to" type="date"></label><label>種類<select id="filterType"><option value="all">すべて</option><option value="expense">支出</option><option value="income">収入</option></select></label><label>キーワード<input id="keyword" placeholder="メモ・店舗名・カテゴリー"></label><label>カテゴリー<select id="filterCat"><option value="">すべて</option></select></label><label>状態<select id="filterStatus"><option value="all">すべて</option><option value="actual">確定</option><option value="planned">予定</option></select></label><label>最低金額（円）<input id="filterMin" type="number" min="0" step="1" inputmode="numeric"></label><label>最高金額（円）<input id="filterMax" type="number" min="0" step="1" inputmode="numeric"></label><label>予算対象（支出）<select id="filterBudget"><option value="all">すべて</option><option value="in">対象のみ</option><option value="out">対象外のみ</option></select></label><label>並べ替え<select id="filterSort"><option value="new">日付：新しい順</option><option value="old">日付：古い順</option><option value="high">金額：高い順</option><option value="low">金額：低い順</option></select></label></div><div class="actions"><button id="filterClear">条件をリセット</button></div></details><div id="recordSummary" class="notice"></div><div id="recordPagesRC" class="actions" hidden></div><div id="recordList"></div></div></section>
-<section id="calendar" class="tab"><div class="row"><h2>カレンダー</h2><div class="actions"><button id="calPrev" aria-label="前月">‹</button><strong id="calTitle"></strong><button id="calNext" aria-label="翌月">›</button><button id="calToday">今月</button></div></div><div class="panel"><div id="calSummary" class="notice"></div><p class="muted">青：確定収入　赤：確定支出　予定：未確定の収支　定期：固定費・定期収支　◇：年間支出・貯蓄目標</p><div id="calGrid" class="calgrid"></div><p class="muted">金額未定の予定は件数のみ表示。支出なしは過去または今日の確定支出がない日（未入力の日も含む）。</p></div><div class="panel" id="calDetail"></div></section><section id="budget" class="tab"><h2>予算管理</h2><div id="budgetSwitch10" class="seg10" role="group" aria-label="予算の表示">
+<section id="records" class="tab"><h2>収支記録</h2><div class="panel"><details id="recordFiltersRC"><summary>絞り込み<span id="filterNoteRC"></span></summary><div class="grid sectiongap"><label>開始日<input id="from" type="date"></label><label>終了日<input id="to" type="date"></label><label>種類<select id="filterType"><option value="all">すべて</option><option value="expense">支出</option><option value="income">収入</option></select></label><label>キーワード<input id="keyword" placeholder="メモ・店舗名・カテゴリー"></label><label>カテゴリー<select id="filterCat"><option value="">すべて</option></select></label><label>状態<select id="filterStatus"><option value="all">すべて</option><option value="actual">確定</option><option value="planned">予定</option></select></label><label>最低金額（円）<input id="filterMin" type="number" min="0" step="1" inputmode="numeric"></label><label>最高金額（円）<input id="filterMax" type="number" min="0" step="1" inputmode="numeric"></label><label>予算対象（支出）<select id="filterBudget"><option value="all">すべて</option><option value="in">対象のみ</option><option value="out">対象外のみ</option></select></label><label>並べ替え<select id="filterSort"><option value="new">日付：新しい順</option><option value="old">日付：古い順</option><option value="high">金額：高い順</option><option value="low">金額：低い順</option></select></label></div><div class="actions"><button id="filterClear">条件をリセット</button></div></details><details id="sums14"><summary>合計・平均</summary><div id="recordSummary" class="notice"></div></details><div id="recordPagesRC" class="actions" hidden></div><div id="recordList"></div></div></section>
+<section id="calendar" class="tab"><div class="row"><h2>カレンダー</h2><div class="actions"><button id="calPrev" aria-label="前月">‹</button><strong id="calTitle"></strong><button id="calNext" aria-label="翌月">›</button><button id="calToday">今月</button></div></div><div class="panel"><div id="calSummary" class="notice"></div><p class="muted">青：確定収入　赤：確定支出　予定：未確定の収支　定期：固定費・定期収支　◇：年間支出・貯蓄目標</p><div id="calGrid" class="calgrid"></div><p class="muted">金額未定の予定は件数のみ表示。支出なしは過去または今日の確定支出がない日（未入力の日も含む）。</p></div><div class="panel" id="calDetail"></div></section><section id="budget" class="tab"><h2>予算</h2><div id="budgetSwitch10" class="seg10" role="group" aria-label="予算の表示">
  <button type="button" id="chooseAuto10" aria-controls="autoArea10">毎日の予算</button>
  <button type="button" id="chooseManual10" aria-controls="manualArea10">手動予算</button>
 </div>
 <div id="autoArea10">
+ <div id="setup12" hidden><div id="starter11" hidden>
+ <form id="starterForm11" autocomplete="off">
+  <div class="startInputs11">
+   <div class="starterLine11"><label for="baseIn11"><span class="sign11 in11" aria-hidden="true">＋</span>固定収入</label><div><input id="baseIn11" type="number" inputmode="numeric" placeholder="給与など" min="0" max="999999999999" step="1" required><span>円</span></div></div>
+   <div class="starterLine11"><label for="baseOut11"><span class="sign11 out11" aria-hidden="true">−</span>固定費</label><div><input id="baseOut11" type="number" inputmode="numeric" placeholder="家賃など" min="0" max="999999999999" step="1"><span>円</span></div></div>
+   <div class="starterLine11"><label for="baseSave11"><span class="sign11 hold11" aria-hidden="true">−</span>先取り貯金</label><div><input id="baseSave11" type="number" inputmode="numeric" placeholder="0" min="0" max="999999999999" step="1"><select aria-label="貯金の単位" id="quickUnit11"><option value="yen">円</option><option value="gross">％</option></select></div></div>
+   <details class="when14"><summary>計算開始日</summary><div class="starterLine11 when11"><label for="begin11">計算開始日</label><select id="begin11"><option value="today">今日から1カ月</option><option value="first">今月1日から</option></select></div>
+   <div class="muted" id="starterHint11"></div></details>
+  <div class="starterTop11">
+   <div class="starterName11"><span class="startMark11" aria-hidden="true"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="18" r="14.6"/><path d="M18 8v10l7 4M4 18h2m24 0h2M18 31v1"/></svg></span>毎日の予算</div>
+   <div class="startPrompt11" id="starterLabel11">1日いくら使えますか？</div>
+   <div id="starterDaily11" aria-live="polite"></div>
+   <div id="starterCaption11">1カ月分を入力すると、ここに1日分が表示されます。</div>
+  </div>
+   <button class="primary" type="submit" id="startNow11">この予算で始める</button>
+   <button type="button" id="setupJump10">詳細設定　›</button>
+  </div>
+ </form>
+</div>
+</div>
+
  <div id="activePlan10" hidden>
   <div class="panel" id="planOverview10"></div><div id="cycleCustom11" class="panel" hidden></div><div id="marked11" class="panel" hidden></div>
-  <div id="trend10"></div><div id="timeline11"></div><div id="history11"></div>
+  <details class="fold14" id="dayFold14"><summary>日別明細</summary><div id="timeline11"></div></details><details class="fold14" id="trendFold14"><summary>日別の推移</summary><div id="trend10"></div></details><div id="history11"></div>
  </div>
  <div class="panel setup10" id="planBox10">
   <div class="row title10"><h3 id="planTitle10">毎日の予算を設定</h3><button type="button" id="closePlan10" hidden>閉じる</button></div>
@@ -888,7 +1102,7 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
        <p class="muted">期間中は旅費を日割りして表示します。通常の予算にも同じ収支が1回だけ反映され、旅行の翌日に表示が戻ります。最長366日です。</p>
       </div>
      </fieldset>
-     <div id="matches10" hidden></div>
+     <button type="button" id="allEdit14">詳細設定　›</button><div id="matches10" hidden></div>
      <div class="preview10">
       <div id="preview10" aria-live="polite"></div>
       <p id="planError10" class="bad" role="alert" hidden></p>
@@ -911,7 +1125,7 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
   </details>
  </div>
 </div>
-<div id="manualArea10"><div id="manualInfo10" class="notice" hidden>ホームには「毎日の予算」を表示中です。手動予算も並行して管理できます。 <button type="button" id="manualReturn10">手動予算に戻す</button></div><div class="panel"><form id="budgetForm"><div class="grid"><label>月間総予算（円）<input id="monthly" type="number" min="0" step="1" required></label><label>年間総予算（円）<input id="yearly" type="number" min="0" step="1" required></label></div><p class="muted">0円は予算未設定。年間予算は暦年単位です。</p><button class="primary" type="submit">予算を保存</button></form></div><div class="panel"><h3>予算期間・繰り越し</h3><form id="periodForm"><div class="grid"><label>月間開始日（1〜31）<input id="startDay" type="number" min="1" max="31" required></label><label>週間予算（円）<input id="weekly" type="number" min="0" step="1" required></label><label>日間予算（円）<input id="daily" type="number" min="0" step="1" required></label><label>日ごとの繰り越し開始日<input id="dayStart08" type="date" min="1000-01-01" required aria-describedby="carryHint08"></label><label>年間総予算の方式<select id="yearMode"><option value="manual">手動設定</option><option value="auto">月別基本予算の合計</option></select></label><label>総予算の繰り越し<select id="carryMode"><option value="none">なし</option><option value="positive">余りのみ</option><option value="both">余り・超過</option><option value="negative">超過のみ</option></select></label><label>余りの繰り越し割合（%）<input id="carryPct" type="number" min="1" max="100" required></label><label>余りの繰り越し上限（0＝上限なし）<input id="carryCap" type="number" min="0" required></label></div><p class="muted" id="carryHint08">開始日からの余りを翌日に全額加えます。予算や開始日を変更すると、その日から再計算します。予算期間をまたぐときは、総予算の繰り越し設定を使います。</p><label><input id="warn" type="checkbox">予算超過を警告する</label><button class="primary">期間・設定を保存</button></form><div id="shortBudget"></div></div><div class="panel"><h3>月別総予算</h3><form id="overrideForm"><div class="grid"><label>対象月<input id="overrideMonth" type="month" required></label><label>総予算（円）<input id="overrideAmount" type="number" min="0" required></label></div><button class="primary">月別予算を保存</button><button type="button" id="useLastYear">前年同期間の支出を入力</button></form><div id="overrideList"></div></div><div class="panel"><h3>カテゴリー別予算</h3><form id="catForm"><div class="grid"><label>カテゴリー<select id="bcat"></select></label><label>予算（円）<input id="bamount" type="number" min="0" step="1" required></label><label>期間<select id="catScope"><option value="month">毎月共通</option><option value="override">指定月のみ</option><option value="year">年間</option></select></label><label>指定月<input id="catMonth" type="month"></label><label>繰り越し（毎月共通）<select id="catCarry"><option value="none">なし</option><option value="positive">余りのみ</option><option value="both">余り・超過</option><option value="negative">超過のみ</option></select></label><label>余りの割合（%）<input id="catPct" type="number" min="1" max="100" value="100"></label><label>余りの上限（0＝なし）<input id="catCap" type="number" min="0" value="0"></label></div><label><input type="checkbox" id="catExclude">このカテゴリーを予算対象外にする</label><button class="primary">設定する</button> <button type="button" id="catRevertRC" hidden>指定月を共通予算に戻す</button></form><div id="catList" class="sectiongap"></div></div></div></section>
+<div id="manualArea10"><div id="manualInfo10" class="notice" hidden>ホームには「毎日の予算」を表示中です。手動予算も並行して管理できます。 <button type="button" id="manualReturn10">手動予算に戻す</button></div><div class="panel"><form id="budgetForm"><div class="grid"><label>月間総予算（円）<input id="monthly" type="number" min="0" step="1" required></label><label>年間総予算（円）<input id="yearly" type="number" min="0" step="1" required></label></div><p class="muted">0円は予算未設定。年間予算は暦年単位です。</p><button class="primary" type="submit">予算を保存</button></form></div><div class="panel"><h3>予算期間・繰り越し</h3><form id="periodForm"><div class="grid"><label>月間開始日（1〜31）<input id="startDay" type="number" min="1" max="31" required></label><label>週間予算（円）<input id="weekly" type="number" min="0" step="1" required></label><label>日間予算（円）<input id="daily" type="number" min="0" step="1" required></label><label>日ごとの繰り越し開始日<input id="dayStart08" type="date" min="1000-01-01" required aria-describedby="carryHint08"></label><label>年間総予算の方式<select id="yearMode"><option value="manual">手動設定</option><option value="auto">月別基本予算の合計</option></select></label><label>総予算の繰り越し<select id="carryMode"><option value="none">なし</option><option value="positive">余りのみ</option><option value="both">余り・超過</option><option value="negative">超過のみ</option></select></label><label>余りの繰り越し割合（%）<input id="carryPct" type="number" min="1" max="100" required></label><label>余りの繰り越し上限（0＝上限なし）<input id="carryCap" type="number" min="0" required></label></div><p class="muted" id="carryHint08">日ごとの余りは翌日に加えます。日間予算で「余り・超過」「超過のみ」を選ぶと、使い過ぎも翌日に引き継ぎます。予算期間の区切りで繰り越しの割合や上限を適用します。予算や開始日を変更すると、指定した開始日から再計算します。</p><label><input id="warn" type="checkbox">予算超過を警告する</label><button class="primary">期間・設定を保存</button></form><div id="shortBudget"></div></div><div class="panel"><h3>月別総予算</h3><form id="overrideForm"><div class="grid"><label>対象月<input id="overrideMonth" type="month" required></label><label>総予算（円）<input id="overrideAmount" type="number" min="0" required></label></div><button class="primary">月別予算を保存</button><button type="button" id="useLastYear">前年同期間の支出を入力</button></form><div id="overrideList"></div></div><div class="panel"><h3>カテゴリー別予算</h3><form id="catForm"><div class="grid"><label>カテゴリー<select id="bcat"></select></label><label>予算（円）<input id="bamount" type="number" min="0" step="1" required></label><label>期間<select id="catScope"><option value="month">毎月共通</option><option value="override">指定月のみ</option><option value="year">年間</option></select></label><label>指定月<input id="catMonth" type="month"></label><label>繰り越し（毎月共通）<select id="catCarry"><option value="none">なし</option><option value="positive">余りのみ</option><option value="both">余り・超過</option><option value="negative">超過のみ</option></select></label><label>余りの割合（%）<input id="catPct" type="number" min="1" max="100" value="100"></label><label>余りの上限（0＝なし）<input id="catCap" type="number" min="0" value="0"></label></div><label><input type="checkbox" id="catExclude">このカテゴリーを予算対象外にする</label><button class="primary">設定する</button> <button type="button" id="catRevertRC" hidden>指定月を共通予算に戻す</button></form><div id="catList" class="sectiongap"></div></div></div></section>
 <section id="recurring" class="tab"><h2>固定費・定期収支</h2><div class="panel"><form id="repeatForm"><input id="rid" type="hidden"><div class="grid"><label>名称<input id="rname" required maxlength="100" placeholder="例：通信費"></label><label>種類<select id="rtype"><option value="expense">支出</option><option value="income">収入</option></select></label><label>カテゴリー<select id="rcat"></select></label><label>金額（円・変動なら0）<input id="ramount" type="number" min="0" step="1" required></label><label>初回予定日<input id="rstart" type="date" required></label><label>周期<select id="rinterval"><option value="day">毎日</option><option value="week">毎週</option><option value="month" selected>毎月</option><option value="year">毎年</option></select></label><label>周期の間隔<input id="rstep" type="number" min="1" max="120" value="1" required></label><label>登録方法<select id="rmode"><option value="auto">自動で確定</option><option value="confirm">確認後に登録（変動額も可）</option></select></label></div><label>年間支出との紐付け（任意）<select id="rannual"><option value="">なし</option></select></label><label><input id="rexclude" type="checkbox">予算対象外（支出のみ）</label><p class="muted">指定日がない月は月末に登録します。変動額は確認方式を選んでください。起動時に未処理分を確認します。停止中の分は再開時にさかのぼって登録しません。</p><button class="primary">保存する</button><button type="button" id="clearRepeat">クリア</button></form></div><div id="pendingList" class="panel"></div><div id="repeatList" class="panel"></div></section><section id="annual" class="tab"><h2>年間・長期支出</h2><div class="panel"><form id="annualForm"><input type="hidden" id="aid"><label>支出名<input id="aname" required maxlength="100" placeholder="例：自動車税"></label><div class="grid"><label>支払額（円）<input id="acost" type="number" min="1" step="1" required></label><label>支払周期（月）<input id="acycle" type="number" min="1" max="600" step="1" value="12" required></label><label>次回支払予定日（任意）<input id="adue" type="date"></label><label>積立残高（円）<input id="asaved" type="number" min="0" step="1" value="0" required></label></div><label>計算方法<select id="amode"><option value="cycle">支払周期で均等割り</option><option value="due">次回支払日までの不足額を月割り</option></select></label><p class="muted">積立は家計簿の支出ではありません。支払いを収支入力または定期収支でこの項目に紐付けると残高を減額し、同月の予算計算で重複を調整します。支払い後は編集で次回支払予定日を更新してください。期限方式は今月と支払月を含め、端数は切り上げます。支払月以降に紐付けた確定支出は今回の必要額から差し引きます。</p><button class="primary">保存する</button><button type="button" id="clearAnnual">クリア</button></form></div><div id="annualList"></div></section>
 <section id="goals" class="tab"><h2>貯蓄目標</h2><div class="panel"><form id="goalForm"><input type="hidden" id="gid"><label>目標名<input id="gname" required maxlength="100" placeholder="例：生活防衛資金"></label><div class="grid"><label>目標金額（円）<input id="gamount" type="number" min="1" step="1" required></label><label>現在の資産額（この目標分・円）<input id="gcurrent" type="number" min="0" step="1" required></label><label>目標達成日<input id="gdue" type="date" required></label></div><button class="primary">保存する</button><button type="button" id="clearGoal">クリア</button></form></div><div id="goalList"></div></section>
 <section id="analysis" class="tab"><h2>集計・分析</h2><div class="panel"><div class="grid"><label>集計単位<select id="analysisMode"><option value="month">月間（予算期間）</option><option value="day">日間</option><option value="week">週間（月〜日）</option><option value="year">年間（1〜12月）</option><option value="custom">任意期間</option></select></label><label id="analysisAnchorLabel">基準日<input id="analysisAnchor" type="date"></label><label id="analysisFromLabel" hidden>開始日<input id="analysisFrom" type="date"></label><label id="analysisToLabel" hidden>終了日<input id="analysisTo" type="date"></label><label>カテゴリー<select id="analysisCat"><option value="">すべて</option></select></label></div><div class="actions"><button id="analysisPrev">前の期間</button><button id="analysisNext">次の期間</button><button id="analysisToday">今日・今月</button></div><p id="analysisPeriod" class="muted"></p><div id="analysisTotals" class="grid"></div><div id="analysisCompare"></div></div><div class="panel"><h3>カテゴリー別支出</h3><div id="breakdown"></div></div><div class="panel"><h3>期間内の収支推移</h3><div id="periodTrend"></div></div><div class="panel"><h3>直近12予算期間の収支・予算比較</h3><div id="history"></div><div id="analysisStats"></div></div></section>
@@ -920,7 +1134,7 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
 <section id="batch" class="tab"><h2>収支の一括入力</h2><div class="panel"><form id="batchForm"><div id="batchRows"></div><div class="actions"><button type="button" id="batchAdd">＋ 行を追加</button><button class="primary">まとめて保存</button></div></form><p class="muted">入力された全行を確認してから保存します。年間支出の紐付けは個別編集で設定できます。</p></div></section>
 <section id="favs" class="tab"><h2>お気に入り管理</h2><div class="panel" id="favManageList"></div><button data-tab="entry" id="favBack">入力へ戻る</button></section>
 <section id="simulate" class="tab"><h2>家計改善シミュレーション</h2><div class="panel"><p class="muted">実際の家計簿には反映しません。毎月同じ収支が続く場合の試算です。</p><button id="simBase">今月の確定収支を読み込む</button><form id="simForm"><label>シミュレーション名<input id="simName" maxlength="80" required value="家計改善案"></label><table class="reporttable"><thead><tr><th>月間・年間項目</th><th>現在</th><th>変更後</th></tr></thead><tbody><tr><td>月間収入</td><td><input aria-label="現在の月間収入" id="si0" type="number" min="0" max="999999999999" required value="0"></td><td><input aria-label="変更後の月間収入" id="si1" type="number" min="0" max="999999999999" required value="0"></td></tr><tr><td>月間支出（下記の年払いを除く）</td><td><input aria-label="現在の月間支出" id="se0" type="number" min="0" max="999999999999" required value="0"></td><td><input aria-label="変更後の月間支出" id="se1" type="number" min="0" max="999999999999" required value="0"></td></tr><tr><td>年間追加収入</td><td><input aria-label="現在の年間追加収入" id="syi0" type="number" min="0" max="999999999999" required value="0"></td><td><input aria-label="変更後の年間追加収入" id="syi1" type="number" min="0" max="999999999999" required value="0"></td></tr><tr><td>年間追加支出</td><td><input aria-label="現在の年間追加支出" id="sye0" type="number" min="0" max="999999999999" required value="0"></td><td><input aria-label="変更後の年間追加支出" id="sye1" type="number" min="0" max="999999999999" required value="0"></td></tr></tbody></table><label>貯蓄目標への影響（任意）<select id="simGoal"></select></label><div class="actions"><button type="button" id="simCalc" class="primary">試算する</button><button type="submit">試算を保存</button><button type="button" id="simClear">新規</button></div></form><div id="simResult"></div></div><div class="panel"><h3>保存した試算</h3><div id="simList"></div></div></section>
-<section id="reports" class="tab"><h2 class="no-print">収支報告書</h2><div class="panel no-print"><div class="grid"><label>報告書の種類<select id="reportType"><option value="month">月間（予算期間）</option><option value="year">年間（暦年）</option></select></label><label>対象月（年間は年のみ使用）<input id="reportMonth" type="month"></label></div><div class="actions"><button id="reportNow">今月</button><button id="reportClose">手動締め</button><button id="reportPrint">印刷・PDF保存</button></div><p class="muted">期間終了後は自動的に締め済みとして表示します。締め後も編集でき、報告書は現在の記録から再計算します。</p></div><div id="reportResult" class="reportprint"></div></section><section id="settings" class="tab"><h2>設定・データ</h2>
+<section id="reports" class="tab"><h2 class="no-print">収支報告書</h2><div class="panel no-print"><div class="grid"><label>報告書の種類<select id="reportType"><option value="month">月間（予算期間）</option><option value="year">年間（暦年）</option></select></label><label>対象月（年間は年のみ使用）<input id="reportMonth" type="month"></label></div><div class="actions"><button id="reportNow">今月</button><button id="reportClose">手動締め</button><button id="reportPrint">印刷・PDF保存</button></div><p class="muted">期間終了後は自動的に締め済みとして表示します。締め後も編集でき、報告書は現在の記録から再計算します。</p></div><div id="reportResult" class="reportprint"></div></section><section id="settings" class="tab"><h2>設定</h2>
 <div class="panel" id="bookSettings04">
  <h3 id="bookTitle04">家計簿</h3>
  <div class="bookControls04">
@@ -928,21 +1142,32 @@ body.compact12>header{padding:6px max(14px,calc((100vw - 740px)/2));border:0;gap
   <button type="button" id="manageBooks" aria-controls="books">管理・合算</button>
  </div>
 </div>
-<div class="panel"><h3>デザイン</h3><button id="openCats">カテゴリー管理</button><label>テーマ<select id="theme"><option value="white">シンプルホワイト</option><option value="black">プレミアムブラック</option><option value="green">ナチュラルグリーン</option><option value="blue">金融アプリ風ブルー</option></select></label></div><div class="panel"><h3>ホーム画面・表示設定</h3><div class="grid"><label>文字サイズ<select id="font06"><option value="small">小</option><option value="normal">標準</option><option value="large">大</option></select></label><label>ホームの表示モード<select id="mode06"><option value="detail">詳細</option><option value="simple">簡易</option></select></label></div><p class="muted">詳細モードの表示項目と順番を変更できます。</p><div id="layout06"></div><button id="layoutReset">初期レイアウトに戻す</button></div><div class="panel"><h3>プライバシー・セキュリティ</h3><p id="securityStatus07" class="muted"></p><form id="securityForm07" autocomplete="off"><label><input type="checkbox" id="pinEnabled07">暗証番号で閲覧ロック（画面のみ）</label><label>暗証番号（4〜8桁）<input type="password" id="pinNew07" inputmode="numeric" maxlength="8" autocomplete="new-password"></label><label><input type="checkbox" id="encryption07">保存データを暗号化する</label><label>暗号化パスワード（12文字以上）<input type="password" id="passNew07" autocomplete="new-password"></label><label>暗号化パスワードの確認<input type="password" id="passConfirm07" autocomplete="new-password"></label><label>自動ロック<select id="auto07"><option value="0">なし</option><option value="1">1分</option><option value="3">3分</option><option value="5">5分</option><option value="10">10分</option><option value="15">15分</option><option value="30">30分</option><option value="60">60分</option></select></label><div class="actions"><button type="submit" class="primary" id="securityApply07">設定を保存</button><button type="button" id="lockNow07">今すぐロック</button></div></form><p class="muted">暗証番号（PIN）は画面の閲覧を制限するだけで、保存データは暗号化しません。保存の暗号化を有効にすると全家計簿をAES-256-GCMで保護します。両方有効なら起動時に両方入力します。暗号化パスワードを忘れると暗号化されたデータは復元できません。別端末・旧版・既存の平文バックアップは保護されません。暗号化にはHTTPS等の対応環境が必要です。</p></div><div class="panel"><h3>バックアップ</h3><p class="muted">データはこのブラウザに保存されます。ブラウザのデータ削除などで消える場合があるため、定期的にバックアップしてください。暗号化バックアップを利用できます。JSON・CSVの通常出力は平文です。</p><div class="actions"><button id="export">JSON保存（平文）</button><button id="csv">収支CSV出力</button><button id="csvImport08">収支CSV取り込み</button><input id="csvFile08" type="file" accept=".csv,text/csv" hidden><button id="restore">復元</button><input id="file" type="file" accept=".json,application/json" hidden style="display:none"></div><div class="csv08"><p class="muted">本ソフトのCSV形式（UTF-8、最大5万件・16MB）に対応。現在の家計簿に追記します。レシート画像、年間支出や定期収支との紐付け、予算設定などを含めて移行するときはJSONを使ってください。</p><div id="csvPreview08" class="notice" hidden></div><div class="actions" id="csvActions08" hidden><button class="primary" id="csvApply08">確認して取り込む</button><button id="csvCancel08">取り消し</button></div></div><div class="backup08"><label>バックアップのお知らせ<select id="backupInterval08"><option value="0">なし</option><option value="7">7日</option><option value="30">30日</option><option value="90">90日</option></select></label><p class="muted" id="backupStatus08"></p></div><h3 class="sectiongap">暗号化バックアップ</h3><label>バックアップ用パスワード（12文字以上）<input type="password" id="backupPass07" autocomplete="new-password"></label><label>パスワード確認<input type="password" id="backupConfirm07" autocomplete="new-password"></label><button id="backupEncrypt07" class="primary">暗号化JSONを保存</button><label class="sectiongap">暗号化ファイル復元用パスワード（復元ボタンを押す前に入力）<input type="password" id="restorePass07" autocomplete="off"></label><p class="muted">バックアップのパスワードは端末の保存設定とは別です。忘れると暗号化バックアップは復元できません。復元先のPINや暗号化設定は変わりません。</p></div><div class="panel"><h3>タイムイズマネー v1.0 RC13</h3><p>収支・予算・定期収支・年間支出・貯蓄目標は家計簿ごとに管理します。JSONは全家計簿を保存し、復元時には全家計簿を置き換えます。端末の暗証番号と暗号化設定は引き継ぎません。</p><p class="muted">家計簿の内容は送信しません。このHTMLはオフラインで使えます。ファイルの移動や改名、ブラウザの変更により保存データが見えなくなる場合があります。更新前に全家計簿のJSONを保存してください。</p><button id="reset" class="danger">全データを削除</button></div></section>
-</main><section id="lock07" aria-label="閲覧ロック"><div class="panel"><small>TIME IS MONEY · v1.0 RC13</small><h2>タイムイズマネー</h2><p id="lockMessage07" role="status">保存データを確認しています。</p><form id="unlockForm07" hidden autocomplete="off"><label id="unlockPasswordRow07">暗号化パスワード<input id="unlockPassword07" type="password" autocomplete="current-password"></label><label id="unlockPinRow07">暗証番号<input id="unlockPin07" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label><button id="unlockGo07" class="primary full" type="submit">ロック解除</button></form><button id="lockReload02" hidden>再読み込み</button><button id="lockRetry07" hidden>保存を再試行</button><button id="lockDiscard07" hidden>未保存の変更を破棄</button></div></section><div id="toast" role="status"></div><script>
+<div class="panel"><h3>デザイン</h3><button id="openCats">カテゴリー管理</button><label>テーマ<select id="theme"><option value="white">シンプルホワイト</option><option value="black">プレミアムブラック</option><option value="green">ナチュラルグリーン</option><option value="blue">金融アプリ風ブルー</option></select></label></div><div class="panel"><h3>ホーム画面・表示設定</h3><div class="grid"><label>文字サイズ<select id="font06"><option value="small">小</option><option value="normal">標準</option><option value="large">大</option></select></label><label>月別の家計の表示<select id="mode06"><option value="detail">詳細</option><option value="simple">簡易</option></select></label></div><p class="muted">「その他」→「月別の家計・内訳」の詳細表示で、項目と順番を変更できます。</p><div id="layout06"></div><button id="layoutReset">初期レイアウトに戻す</button></div><div class="panel"><h3>プライバシー・セキュリティ</h3><p id="securityStatus07" class="muted"></p><form id="securityForm07" autocomplete="off"><label><input type="checkbox" id="pinEnabled07">暗証番号で閲覧ロック（画面のみ）</label><label>暗証番号（4〜8桁）<input type="password" id="pinNew07" inputmode="numeric" maxlength="8" autocomplete="new-password"></label><label><input type="checkbox" id="encryption07">保存データを暗号化する</label><label>暗号化パスワード（12文字以上）<input type="password" id="passNew07" autocomplete="new-password"></label><label>暗号化パスワードの確認<input type="password" id="passConfirm07" autocomplete="new-password"></label><label>自動ロック<select id="auto07"><option value="0">なし</option><option value="1">1分</option><option value="3">3分</option><option value="5">5分</option><option value="10">10分</option><option value="15">15分</option><option value="30">30分</option><option value="60">60分</option></select></label><div class="actions"><button type="submit" class="primary" id="securityApply07">設定を保存</button><button type="button" id="lockNow07">今すぐロック</button></div></form><p class="muted">暗証番号（PIN）は画面の閲覧を制限するだけで、保存データは暗号化しません。保存の暗号化を有効にすると全家計簿をAES-256-GCMで保護します。両方有効なら起動時に両方入力します。暗号化パスワードを忘れると暗号化されたデータは復元できません。別端末・旧版・既存の平文バックアップは保護されません。暗号化にはHTTPS等の対応環境が必要です。</p></div><div class="panel"><h3>バックアップ</h3><p class="muted">データはこのブラウザに保存されます。ブラウザのデータ削除などで消える場合があるため、定期的にバックアップしてください。暗号化バックアップを利用できます。JSON・CSVの通常出力は平文です。</p><div class="actions"><button id="export">JSON保存（平文）</button><button id="csv">収支CSV出力</button><button id="csvImport08">収支CSV取り込み</button><input id="csvFile08" type="file" accept=".csv,text/csv" hidden><button id="restore">復元</button><input id="file" type="file" accept=".json,application/json" hidden style="display:none"></div><div class="csv08"><p class="muted">本ソフトのCSV形式（UTF-8、最大5万件・16MB）に対応。現在の家計簿に追記します。レシート画像、年間支出や定期収支との紐付け、予算設定などを含めて移行するときはJSONを使ってください。</p><div id="csvPreview08" class="notice" hidden></div><div class="actions" id="csvActions08" hidden><button class="primary" id="csvApply08">確認して取り込む</button><button id="csvCancel08">取り消し</button></div></div><div class="backup08"><label>バックアップのお知らせ<select id="backupInterval08"><option value="0">なし</option><option value="7">7日</option><option value="30">30日</option><option value="90">90日</option></select></label><p class="muted" id="backupStatus08"></p></div><h3 class="sectiongap">暗号化バックアップ</h3><label>バックアップ用パスワード（12文字以上）<input type="password" id="backupPass07" autocomplete="new-password"></label><label>パスワード確認<input type="password" id="backupConfirm07" autocomplete="new-password"></label><button id="backupEncrypt07" class="primary">暗号化JSONを保存</button><label class="sectiongap">暗号化ファイル復元用パスワード（復元ボタンを押す前に入力）<input type="password" id="restorePass07" autocomplete="off"></label><p class="muted">バックアップのパスワードは端末の保存設定とは別です。忘れると暗号化バックアップは復元できません。復元先のPINや暗号化設定は変わりません。</p></div><div class="panel"><h3>タイムイズマネー v1.0 RC15</h3><p>収支・予算・定期収支・年間支出・貯蓄目標は家計簿ごとに管理します。JSONは全家計簿を保存し、復元時には全家計簿を置き換えます。端末の暗証番号と暗号化設定は引き継ぎません。</p><p class="muted">家計簿の内容は送信しません。更新・機種変更の前に全家計簿のJSONを保存してください。</p><p class="muted" id="pwaState02" role="status">オフライン起動の準備中です。</p><button id="reset" class="danger">全データを削除</button></div></section>
+</main><section id="lock07" aria-label="閲覧ロック"><div class="panel"><small>TIME IS MONEY · v1.0 RC15</small><h2>タイムイズマネー</h2><p id="lockMessage07" role="status">保存データを確認しています。</p><form id="unlockForm07" hidden autocomplete="off"><label id="unlockPasswordRow07">暗号化パスワード<input id="unlockPassword07" type="password" autocomplete="current-password"></label><label id="unlockPinRow07">暗証番号<input id="unlockPin07" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label><button id="unlockGo07" class="primary full" type="submit">ロック解除</button></form><button id="lockReload02" hidden>再読み込み</button><button id="lockRetry07" hidden>保存を再試行</button><button id="lockDiscard07" hidden>未保存の変更を破棄</button></div></section><div id="toast" role="status"></div><script>
 'use strict';const $=id=>document.getElementById(id), KEY='time_is_money_v01', categories={expense:['食費','住居費','光熱費','通信費','車両費','日用品費','医療費','美容・衣服費','趣味・娯楽費','ペット費','交際費','税金・社会保険料','その他'],income:['給料','ボーナス','副業','年金','配当金・利息','臨時収入','還付金','お小遣い','その他収入']};const fresh=()=>({version:4,entries:[],annual:[],goals:[],monthly:0,yearly:0,cat:{},theme:'white',startDay:1,weekly:0,daily:0,yearMode:'manual',warn:true,carry:{mode:'none',pct:100,cap:0},carryStart:'',overrides:{},catYear:{},catOverride:{},catCarry:{},catExcluded:[],recurring:[],pending:[],processed:{}});let state=fresh(),storageOK=true;const yenFormatRC=new Intl.NumberFormat('ja-JP'),fmt=n=>yenFormatRC.format(Math.round(n))+'円', money=n=>`<span class="money${Math.abs(n)>=10000000?" wideRC":""}">${fmt(n)}</span>`, esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2), date=d=>`${String(d.getFullYear()).padStart(4,"0")}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`, now=()=>date(new Date()), iso=s=>typeof s==='string'&&s>='1000-01-01'&&s<='9998-12-31'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s, diff=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/86400000), num=x=>Number($(x).value), nonneg=x=>Number.isSafeInteger(x)&&x>=0&&x<=999999999999, sum=(a,f)=>a.reduce((n,x)=>n+f(x),0), monthCount=(a,b)=>Math.max(1,(+b.slice(0,4)-+a.slice(0,4))*12+(+b.slice(5,7)-+a.slice(5,7))+1);let view=new Date();view.setDate(1);let active='home';
 
 const validIdRC=v=>typeof v==='string'&&v.trim().length>0&&v.length<=512&&!/[\u0000-\u001f]/.test(v);
 function valid(s){return s&&validV3(s)&&[1,2,3,4].includes(s.version)&&nonneg(s.monthly)&&nonneg(s.yearly)&&s.cat&&typeof s.cat==='object'&&Object.values(s.cat).every(nonneg)&&['white','black','green','blue'].includes(s.theme)&&Array.isArray(s.entries)&&s.entries.every(x=>x&&typeof x.id==='string'&&['income','expense'].includes(x.type)&&['actual','planned'].includes(x.status)&&nonneg(x.amount)&&x.amount>0&&iso(x.date)&&typeof x.category==='string'&&typeof x.memo==='string'&&(!Object.hasOwn(x,'store')||typeof x.store==='string')&&typeof x.exclude==='boolean')&&Array.isArray(s.annual)&&s.annual.every(x=>x&&typeof x.id==='string'&&typeof x.name==='string'&&nonneg(x.cost)&&x.cost>0&&Number.isInteger(x.cycle)&&x.cycle>=1&&x.cycle<=600&&nonneg(x.saved)&&['cycle','due'].includes(x.mode)&&(!x.due||iso(x.due))&&(x.mode!=='due'||iso(x.due)))&&Array.isArray(s.goals)&&s.goals.every(x=>x&&typeof x.id==='string'&&typeof x.name==='string'&&nonneg(x.amount)&&x.amount>0&&nonneg(x.current)&&iso(x.due))}
 let timer;function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('toast').style.display='none',3500)}
-const tabs=[['home','ホーム'],['budget','予算'],['records','収支記録'],['calendar','カレンダー'],['recurring','定期収支'],['annual','年間支出'],['goals','貯蓄目標'],['analysis','分析'],['settings','設定']];$('nav').innerHTML=tabs.map(([id,label])=>`<button data-tab="${id}">${label}</button>`).join('');function show(id){navHome12(id);if(id!=='budget'){clearTimeout(previewTimer10);editing10=false;periodFocus10='';panel10='';delete $('planBox10').dataset.book}if(id!=='home')resetQuickRC();if(processRecurring())persistQuiet();active=id;document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('active',e.id===id));document.querySelectorAll('[data-tab]').forEach(e=>e.classList.toggle('active',e.dataset.tab===id||(id==='books'&&e.dataset.tab==='settings'&&e.closest('#nav')!==null)));render();let nav=$('nav'),btn=nav.querySelector('button.active');if(btn){let a=nav.getBoundingClientRect(),b=btn.getBoundingClientRect();if(b.left<a.left||b.right>a.right)nav.scrollLeft+=b.left-a.left-(a.width-b.width)/2}window.scrollTo(0,0)}$('nav').onclick=e=>{if(e.target.dataset.tab)show(e.target.dataset.tab)};
+function show(id){navHome12(id);if(id!=='budget'){clearTimeout(previewTimer10);editing10=false;periodFocus10='';panel10='';delete $('planBox10').dataset.book}if(id!=='home')resetQuickRC();if(processRecurring())persistQuiet();active=id;document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('active',e.id===id));document.querySelectorAll('[data-tab]').forEach(e=>e.classList.toggle('active',e.dataset.tab===id||(id==='books'&&e.dataset.tab==='settings'&&e.closest('#nav')!==null)));render();window.scrollTo(0,0)}
 function period(){return periodFor(monthKey(view))}function inPeriod(x,a,b){return x.date>=a&&x.date<b}function entries(a,b,status,type){return state.entries.filter(x=>inPeriod(x,a,b)&&(!status||x.status===status)&&(!type||x.type===type))}function annualOptions(id,type,selected=$(id).value){let el=$(id);el.innerHTML='<option value="">なし</option>'+state.annual.map(x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`).join('');el.disabled=type!=='expense';el.value=type==='expense'&&state.annual.some(x=>x.id===selected)?selected:''}function paidAnnual(x){return sum(state.entries.filter(e=>e.annualId===x.id&&e.type==='expense'&&e.status==='actual'),e=>e.amount)}function annualBalance(x){return Math.max(0,x.saved-paidAnnual(x))}function appliedDueRC(x,e){
  return x?.mode==='due'&&e.status==='actual'&&e.date.slice(0,7)>=x.due.slice(0,7)
 }
 function paymentDueRC(x){
  return x.mode==='due'?sum(state.entries.filter(e=>e.annualId===x.id&&e.type==='expense'&&appliedDueRC(x,e)),e=>e.amount):0
 }
-function reserve(x){let left=Math.max(0,x.cost-paymentDueRC(x)-annualBalance(x));if(x.mode==='due')return Math.ceil(left/monthCount(now(),x.due));return Math.min(left,Math.ceil(x.cost/x.cycle))}function reserveForPeriod(x,a,b,plans,budgetOnly=true){let linked=sum([...entries(a,b,'actual','expense'),...plans].filter(e=>e.type==='expense'&&e.annualId===x.id&&!appliedDueRC(x,e)&&(!budgetOnly||!isExcluded(e))),e=>e.amount);return Math.max(0,reserve(x)-linked)}function bar(n,d){return `<div class="bar ${d>0&&n>d?'over':''}"><span style="width:${d>0?Math.max(0,Math.min(100,n/d*100)):0}%"></span></div>`}function card(label,value,cls=''){return `<div class="panel"><div class="muted">${label}</div><div class="number ${cls}">${money(value)}</div></div>`}// Keep the 3 days tied to the device's local date, independently of the selected month.
+function reserve(x){let left=Math.max(0,x.cost-paymentDueRC(x)-annualBalance(x));if(x.mode==='due')return Math.ceil(left/monthCount(now(),x.due));return Math.min(left,Math.ceil(x.cost/x.cycle))}
+// Keep reserve(x) on its calendar-month basis. Put the first deposit on
+// today's date, following ones on each month start. Sum only those inside
+// [a,b), and cap the cumulative amount to settle the last yen once.
+function reserveAtPeriod15(x,a,b){
+ const today=now(),each=reserve(x);
+ if(x.mode!=='due'||b<=today||!each)return each;
+ const left=Math.max(0,x.cost-paymentDueRC(x)-annualBalance(x));
+ const before=end=>end<=today?0:Math.min(left,monthCount(today,addDays(end,-1))*each);
+ return before(b)-before(a)
+}
+function reserveForPeriod(x,a,b,plans,budgetOnly=true){let linked=sum([...entries(a,b,'actual','expense'),...plans].filter(e=>e.type==='expense'&&e.annualId===x.id&&!appliedDueRC(x,e)&&(!budgetOnly||!isExcluded(e))),e=>e.amount);return Math.max(0,reserveAtPeriod15(x,a,b)-linked)}function bar(n,d){return `<div class="bar ${d>0&&n>d?'over':''}"><span style="width:${d>0?Math.max(0,Math.min(100,n/d*100)):0}%"></span></div>`}function card(label,value,cls=''){return `<div class="panel"><div class="muted">${label}</div><div class="number ${cls}">${money(value)}</div></div>`}// Keep the 3 days tied to the device's local date, independently of the selected month.
 function budgetDate05(isoDay,short=false){
  const d=new Date(isoDay+'T12:00:00');
  return (d.getMonth()+1)+(short?'/':'月')+d.getDate()+(short?'':'日')+'（'+'日月火水木金土'[d.getDay()]+'）'
@@ -995,7 +1220,10 @@ function spendingDays08(start,until){
 function fixedDays08(today,start){
  const key=currentKey(),rule=state.carry,stop=addDays(today,2),periodStart=monthStart(key);
  if(start<periodStart&&rule.mode==='none')start=periodStart;
- if(rule.mode==='negative'&&start<monthStart(shiftMonth(key,-1)))start=monthStart(shiftMonth(key,-1));
+ // A deficit may span several cycles. Do not truncate its history or
+ // erase it on a forecast-only day. Positive caps and percentages still
+ // apply only at the monthly boundary.
+ const keepDebt=rule.mode==='negative'||rule.mode==='both';
  const paid=spendingDays08(start,stop);
  const events=[...new Set([...paid.keys(),today,addDays(today,1),stop])].sort();
  let cursor=start,close=periodFor(monthOf(start))[1],balance=0;
@@ -1012,7 +1240,7 @@ function fixedDays08(today,start){
   const left=base+carry-spent;
   if(day>=today)rows.push({day,base,carry,spent,left});
   cursor=addDays(day,1);
-  balance=cursor===close?left:Math.max(0,left)
+  balance=keepDebt||cursor===close?left:Math.max(0,left)
  }
  return rows
 }
@@ -1095,14 +1323,15 @@ const quickKindsRC={expense:'支出',income:'収入'};
 let quickBookRC='',quickDateRC='';
 function resetQuickRC(){
  const form=$('quickFormRC');
+ document.body.classList.remove('input14');
  form.reset();quickReset11();form.hidden=true;form.removeAttribute('data-kind');
- $('quickCategoryRC').replaceChildren();
+ $('quickCategoryRC').replaceChildren();$('quickAmountRC').classList.remove('long14');
  $('quickAmountRC').setCustomValidity('');
  quickBookRC=quickDateRC='';
  for(const id of ['quickExpenseRC','quickIncomeRC'])$(id).setAttribute('aria-expanded','false')
 }
-function canQuickRC(){
- if(active!=='home'||!ready07||locking07||busy07||document.body.matches('.vault-locked,.covered02'))return false;
+function canQuickRC(tab='home'){
+ if(active!==tab||!ready07||locking07||busy07||document.body.matches('.vault-locked,.covered02'))return false;
  if(stale07){saveAlert02();toast('別の画面で更新されました。再読み込みしてください。');return false}
  return true
 }
@@ -1123,7 +1352,7 @@ function openQuickRC(kind){
  $('quickIncomeRC').setAttribute('aria-expanded',String(kind==='income'));
  $('quickLabelRC').textContent=quickKindsRC[kind]+'額（円）';
  $('quickSaveRC').textContent=quickKindsRC[kind]+'を保存';
- focusQuickRC($('quickAmountRC'))
+ document.body.classList.add('input14');window.scrollTo(0,0);$('quickAmountRC').focus()
 }
 $('quickExpenseRC').onclick=()=>openQuickRC('expense');
 $('quickIncomeRC').onclick=()=>openQuickRC('income');
@@ -1159,7 +1388,7 @@ $('quickFormRC').onsubmit=e=>{
  window.scrollTo(0,0);
 };
 
-function renderHome(){let [a,b]=period(),key=monthKey(view),inc=sum(entries(a,b,'actual','income'),x=>x.amount),exp=sum(entries(a,b,'actual','expense'),x=>x.amount),spent=spend(a,b),plans=entries(a,b,'planned'),project=projected(a,b),allPlans=[...plans,...project],planned=sum(allPlans.filter(x=>x.type==='expense'),x=>x.amount),pBudget=sum(allPlans.filter(x=>x.type==='expense'&&!isExcluded(x)),x=>x.amount),fixed=sum(project.filter(x=>x.type==='expense'&&!isExcluded(x)),x=>x.amount),pIncome=sum(allPlans.filter(x=>x.type==='income'),x=>x.amount),r=sum(state.annual,x=>reserveForPeriod(x,a,b,allPlans,false)),budgetReserve=sum(state.annual,x=>reserveForPeriod(x,a,b,allPlans)),budget=effective(key),rem=budget.total-spent,free=rem-pBudget-budgetReserve,days=Math.max(0,diff(now()>a?now():a,b));const today08=drawTodayRC(key,budget,free,budgetReserve,rem);$('period').textContent=`${key.slice(0,4)}年${+key.slice(5)}月`; $('dashboard').innerHTML=`${!storageOK?'<div class="notice danger">端末保存が利用できない可能性があります。バックアップしてください。</div>':''}<p class="muted">予算期間：${a} 〜 ${addDays(b,-1)}</p><div class="grid">${card('収入（確定）',inc,'inc')}${card('支出（確定）',exp,'bad')}${card('収支差額',inc-exp,inc>=exp?'good':'bad')}${card('支出予定（定期含む）',planned)}</div><div class="panel sectiongap"><div class="row"><h3>月間予算</h3><button data-tab="budget">設定</button></div>${budget.enabled?`<div class="muted">残り予算</div><div class="number ${rem<0?'bad':'good'}">${money(rem)}</div>${bar(spent,budget.total)}<div class="row muted"><span>対象支出 ${money(spent)}</span><span>有効予算 ${money(budget.total)}</span></div><p class="muted">基本 ${money(budget.base)} ・ 繰り越し ${money(budget.carry)} ・ 消化率 ${usedRC(spent,budget.total)} ・ 残り ${budget.total>0?(rem/budget.total*100).toFixed(1)+'%':'―'}</p>${rem<0&&state.warn?'<p class="bad">予算を超過しています。</p>':''}<div class="grid sectiongap"><div><div class="muted">未確定の定期支出（予算対象・登録額）</div><strong>${money(fixed)}</strong></div><div><div class="muted">自由使用可能額（予定・積立控除後）</div><strong class="${free<0?'bad':'good'}">${money(free)}</strong></div><div><div class="muted">残り${days}日の平均額</div><strong>${days?money(Math.floor(Math.max(0,free)/days)):'―'}</strong></div></div>`:'<p class="empty">月間予算を設定すると残額を表示します。</p>'}<p class="muted">${autoEnabled10()?'手動の月間予算です。自動日割りと別に管理でき、分割した支出は支払月に全額を計上します。':'今日の残りは、日間予算または日割り額に前日までの余りを加え、今日の対象支出を引いた金額です。日割りでは繰り越し分を除いてから残り日数で割ります。'}金額未定の定期支出は0円で試算します。同月の紐付け支払い・予定と積立の重なりを控除します。自由使用可能額は予算対象の支払いのみ、現金収支は全支払いを反映します。積立は現在の残高で試算します。</p></div><div class="panel"><h3>今日・今週の予算</h3>${shortBudgetHTML(today08)}</div>${state.pending.length?`<div class="notice">確認待ちの定期収支 ${state.pending.length}件 <button data-tab="recurring">確認する</button></div>`:''}<div class="grid">${card('年間積立（重複調整後）',r)}${card('予定込み収支見込み（現金収支）',inc+pIncome-exp-planned,inc+pIncome-exp-planned>=0?'good':'bad')+card('積立考慮後の参考余剰額',inc+pIncome-exp-planned-r,inc+pIncome-exp-planned-r>=0?'good':'bad')}</div><div class="panel sectiongap"><div class="row"><h3>貯蓄目標</h3><button data-tab="goals">詳細</button></div>${state.goals.length?state.goals.map(g=>{let p=goalPlanRC(g);return `<div class="row"><span>${esc(g.name)}</span><strong>${!p.r?'達成！':p.days<0?'期限経過':p.days===0?money(p.r)+' / 今日':money(p.monthly)+' / 月'}</strong></div>${bar(Math.min(g.current,g.amount),g.amount)}`}).join(''):'<p class="empty">貯蓄目標を登録できます。</p>'}</div><div class="panel sectiongap"><h3>最近の収支</h3>${entryHTML(state.entries.filter(x=>inPeriod(x,a,b)).sort((x,y)=>y.date.localeCompare(x.date)).slice(0,5),false)}<button class="primary jump full" data-tab="entry">＋ 収支を登録</button></div>`}
+function renderHome(){let [a,b]=period(),key=monthKey(view),inc=sum(entries(a,b,'actual','income'),x=>x.amount),exp=sum(entries(a,b,'actual','expense'),x=>x.amount),spent=spend(a,b),plans=entries(a,b,'planned'),project=projected(a,b),allPlans=[...plans,...project],planned=sum(allPlans.filter(x=>x.type==='expense'),x=>x.amount),pBudget=sum(allPlans.filter(x=>x.type==='expense'&&!isExcluded(x)),x=>x.amount),fixed=sum(project.filter(x=>x.type==='expense'&&!isExcluded(x)),x=>x.amount),pIncome=sum(allPlans.filter(x=>x.type==='income'),x=>x.amount),r=sum(state.annual,x=>reserveForPeriod(x,a,b,allPlans,false)),budgetReserve=sum(state.annual,x=>reserveForPeriod(x,a,b,allPlans)),budget=effective(key),rem=budget.total-spent,free=rem-pBudget-budgetReserve,days=Math.max(0,diff(now()>a?now():a,b));const today08=drawTodayRC(key,budget,free,budgetReserve,rem);$('period').textContent=`${key.slice(0,4)}年${+key.slice(5)}月`; $('dashboard').innerHTML=`${!storageOK?'<div class="notice danger">端末保存が利用できない可能性があります。バックアップしてください。</div>':''}<p class="muted">予算期間：${a} 〜 ${addDays(b,-1)}</p><div class="grid">${card('収入（確定）',inc,'inc')}${card('支出（確定）',exp,'bad')}${card('収支差額',inc-exp,inc>=exp?'good':'bad')}${card('支出予定（定期含む）',planned)}</div><div class="panel sectiongap"><div class="row"><h3>月間予算</h3><button data-tab="budget">設定</button></div>${budget.enabled?`<div class="muted">残り予算</div><div class="number ${rem<0?'bad':'good'}">${money(rem)}</div>${bar(spent,budget.total)}<div class="row muted"><span>対象支出 ${money(spent)}</span><span>有効予算 ${money(budget.total)}</span></div><p class="muted">基本 ${money(budget.base)} ・ 繰り越し ${money(budget.carry)} ・ 消化率 ${usedRC(spent,budget.total)} ・ 残り ${budget.total>0?(rem/budget.total*100).toFixed(1)+'%':'―'}</p>${rem<0&&state.warn?'<p class="bad">予算を超過しています。</p>':''}<div class="grid sectiongap"><div><div class="muted">未確定の定期支出（予算対象・登録額）</div><strong>${money(fixed)}</strong></div><div><div class="muted">自由使用可能額（予定・積立控除後）</div><strong class="${free<0?'bad':'good'}">${money(free)}</strong></div><div><div class="muted">残り${days}日の平均額</div><strong>${days?money(Math.floor(Math.max(0,free)/days)):'―'}</strong></div></div>`:'<p class="empty">月間予算を設定すると残額を表示します。</p>'}<p class="muted">${autoEnabled10()?'手動の月間予算です。自動日割りと別に管理でき、分割した支出は支払月に全額を計上します。':'今日の残りは、日間予算または日割り額に前日までの余りを加え、今日の対象支出を引いた金額です。日割りでは繰り越し分を除いてから残り日数で割ります。'}金額未定の定期支出は0円で試算します。同月の紐付け支払い・予定と積立の重なりを控除します。自由使用可能額は予算対象の支払いのみ、現金収支は全支払いを反映します。積立は現在の残高で試算します。期限方式の当月分は今日、翌月以降は各月1日に割り当てます。</p></div><div class="panel"><h3>今日・今週の予算</h3>${shortBudgetHTML(today08)}</div>${state.pending.length?`<div class="notice">確認待ちの定期収支 ${state.pending.length}件 <button data-tab="recurring">確認する</button></div>`:''}<div class="grid">${card('年間積立（重複調整後）',r)}${card('予定込み収支見込み（現金収支）',inc+pIncome-exp-planned,inc+pIncome-exp-planned>=0?'good':'bad')+card('積立考慮後の参考余剰額',inc+pIncome-exp-planned-r,inc+pIncome-exp-planned-r>=0?'good':'bad')}</div><div class="panel sectiongap"><div class="row"><h3>貯蓄目標</h3><button data-tab="goals">詳細</button></div>${state.goals.length?state.goals.map(g=>{let p=goalPlanRC(g);return `<div class="row"><span>${esc(g.name)}</span><strong>${!p.r?'達成！':p.days<0?'期限経過':p.days===0?money(p.r)+' / 今日':money(p.monthly)+' / 月'}</strong></div>${bar(Math.min(g.current,g.amount),g.amount)}`}).join(''):'<p class="empty">貯蓄目標を登録できます。</p>'}</div><div class="panel sectiongap"><h3>最近の収支</h3>${entryHTML(state.entries.filter(x=>inPeriod(x,a,b)).sort((x,y)=>y.date.localeCompare(x.date)).slice(0,5),false)}<button class="primary jump full" data-tab="entry">＋ 収支を登録</button></div>`}
 // One ledger item, one amount. Only the automated allowance is prorated.
 function validSpread10(r){
  return !!r&&typeof r==='object'&&!Array.isArray(r)&&Object.keys(r).length===2&&
@@ -1313,9 +1542,9 @@ function syncOptions(id,values){let el=$(id),old=el.value;el.innerHTML='<option 
 const searchIds=['from','to','keyword','filterType','filterCat','filterStatus','filterMin','filterMax','filterBudget','filterSort'];
 let recordsPageRC=0,recordsKeyRC='';
 $('recordPagesRC').onclick=e=>{let n=Number(e.target.dataset.page);if(!Number.isInteger(n))return;recordsPageRC=n;renderRecords();$('recordPagesRC').scrollIntoView({block:'center'})};
-$('recordFiltersRC').open=innerWidth>720;
+$('recordFiltersRC').open=false;
 function renderRecords(){$('recordPagesRC').hidden=true;let from=$('from').value,to=$('to').value,k=$('keyword').value.trim().toLowerCase(),type=$('filterType').value;syncOptions('filterCat',[...categories.expense,...categories.income,...state.entries.map(x=>x.category)]);let cat=$('filterCat').value,status=$('filterStatus').value,min=$('filterMin').value,max=$('filterMax').value,budget=$('filterBudget').value,sort=$('filterSort').value;$('filterNoteRC').textContent=(from||to||k||type!=='all'||cat||status!=='all'||min!==''||max!==''||budget!=='all')?'（条件あり）':'';
-if((from&&!iso(from))||(to&&!iso(to))||(from&&to&&from>to)||(min!==''&&(!nonneg(+min)))||(max!==''&&!nonneg(+max))||(min!==''&&max!==''&&+min>+max)){$('recordSummary').textContent='日付・金額の範囲を確認してください。';$('recordList').innerHTML='';return}let a=state.entries.filter(x=>(!from||x.date>=from)&&(!to||x.date<=to)&&(type==='all'||x.type===type)&&(!cat||catMatches(x.category,cat))&&(status==='all'||x.status===status)&&(min===''||x.amount>=+min)&&(max===''||x.amount<=+max)&&(budget==='all'||(x.type==='expense'&&isExcluded(x)===(budget==='out')))&&(!k||(x.category+' '+x.memo+' '+(x.store||'')).toLowerCase().includes(k))).sort((x,y)=>sort==='old'?x.date.localeCompare(y.date):sort==='high'?y.amount-x.amount||y.date.localeCompare(x.date):sort==='low'?x.amount-y.amount||y.date.localeCompare(x.date):y.date.localeCompare(x.date));let groups=['actual','planned'].map(status=>{let v=a.filter(x=>x.status===status),inc=v.filter(x=>x.type==='income'),exp=v.filter(x=>x.type==='expense');return `<div>${status==='actual'?'確定':'予定'}：収入 ${money(sum(inc,x=>x.amount))} ／ 支出 ${money(sum(exp,x=>x.amount))}<br><small>平均（1件）収入 ${inc.length?money(sum(inc,x=>x.amount)/inc.length):'―'} ／ 支出 ${exp.length?money(sum(exp,x=>x.amount)/exp.length):'―'}</small></div>`});$('recordSummary').innerHTML=`<strong>${a.length}件</strong>${groups.join('')}`;let key=JSON.stringify([bookId,...searchIds.map(id=>$(id).value)]),limit=60,count=Math.ceil(a.length/limit);
+if((from&&!iso(from))||(to&&!iso(to))||(from&&to&&from>to)||(min!==''&&(!nonneg(+min)))||(max!==''&&!nonneg(+max))||(min!==''&&max!==''&&+min>+max)){$('sums14').open=true;$('recordSummary').textContent='日付・金額の範囲を確認してください。';$('recordList').innerHTML='';return}let a=state.entries.filter(x=>(!from||x.date>=from)&&(!to||x.date<=to)&&(type==='all'||x.type===type)&&(!cat||catMatches(x.category,cat))&&(status==='all'||x.status===status)&&(min===''||x.amount>=+min)&&(max===''||x.amount<=+max)&&(budget==='all'||(x.type==='expense'&&isExcluded(x)===(budget==='out')))&&(!k||(x.category+' '+x.memo+' '+(x.store||'')).toLowerCase().includes(k))).sort((x,y)=>sort==='old'?x.date.localeCompare(y.date):sort==='high'?y.amount-x.amount||y.date.localeCompare(x.date):sort==='low'?x.amount-y.amount||y.date.localeCompare(x.date):y.date.localeCompare(x.date));let groups=['actual','planned'].map(status=>{let v=a.filter(x=>x.status===status),inc=v.filter(x=>x.type==='income'),exp=v.filter(x=>x.type==='expense');return `<div>${status==='actual'?'確定':'予定'}：収入 ${money(sum(inc,x=>x.amount))} ／ 支出 ${money(sum(exp,x=>x.amount))}<br><small>平均（1件）収入 ${inc.length?money(sum(inc,x=>x.amount)/inc.length):'―'} ／ 支出 ${exp.length?money(sum(exp,x=>x.amount)/exp.length):'―'}</small></div>`});$('recordSummary').innerHTML=`<strong>${a.length}件</strong>${groups.join('')}`;let key=JSON.stringify([bookId,...searchIds.map(id=>$(id).value)]),limit=60,count=Math.ceil(a.length/limit);
  if(recordsKeyRC!==key){recordsKeyRC=key;recordsPageRC=0}
  let page=recordsPageRC=Math.max(0,Math.min(recordsPageRC,count-1));
  if(count>1){
@@ -1323,7 +1552,7 @@ if((from&&!iso(from))||(to&&!iso(to))||(from&&to&&from>to)||(min!==''&&(!nonneg(
  box.innerHTML=`<button data-page="${page-1}" ${page?'':'disabled'}>前へ</button><label style="margin:0">ページ <input type="number" style="display:inline;width:6em;margin:0" min="1" max="${count}" value="${page+1}" step="1" inputmode="numeric" id="pageRC"> / ${count}</label><button data-page="${page+1}" ${page+1<count?'':'disabled'}>次へ</button>`;
  $('pageRC').onchange=e=>{if(e.target.value&&e.target.checkValidity())recordsPageRC=Number(e.target.value)-1;renderRecords()}
  }
- $('recordList').innerHTML=entryHTML(a.slice(page*limit,(page+1)*limit))}searchIds.forEach(id=>$(id).addEventListener('input',renderRecords));$('filterClear').onclick=()=>{for(let id of searchIds){let el=$(id);el.value=el.tagName==='SELECT'?el.options[0].value:''}renderRecords()};$('recordList').onclick=e=>{let {act,id}=e.target.dataset,x=state.entries.find(x=>x.id===id);if(!x)return;if(act==='edit')editEntry(x);if(act==='confirm'){if(confirm('予定を確定収支に変更しますか？ 日付と金額は編集できます。')){if(x.status!=='planned')return;x.plannedAmountRC=x.amount;x.status='actual';save()}}if(act==='delete'&&confirm('この記録を削除しますか？')){if($('eid').value===id)clearEntry();state.entries=state.entries.filter(x=>x.id!==id);save()}};
+ $('recordList').innerHTML=entryHTML(a.slice(page*limit,(page+1)*limit));foldRecords14()}searchIds.forEach(id=>$(id).addEventListener('input',renderRecords));$('filterClear').onclick=()=>{for(let id of searchIds){let el=$(id);el.value=el.tagName==='SELECT'?el.options[0].value:''}renderRecords()};$('recordList').onclick=e=>{let {act,id}=e.target.dataset,x=state.entries.find(x=>x.id===id);if(!x)return;if(act==='edit')editEntry(x);if(act==='confirm'){if(confirm('予定を確定収支に変更しますか？ 日付と金額は編集できます。')){if(x.status!=='planned')return;x.plannedAmountRC=x.amount;x.status='actual';save()}}if(act==='delete'&&confirm('この記録を削除しますか？')){if($('eid').value===id)clearEntry();state.entries=state.entries.filter(x=>x.id!==id);save()}};
 $('budgetForm').onsubmit=e=>{e.preventDefault();if(!nonneg(num('monthly'))||!nonneg(num('yearly')))return toast('金額を確認してください');state.monthly=num('monthly');state.yearly=num('yearly');ensureCarryStart();anchorDay08(state);save()};
 $('catForm').onsubmit=e=>{e.preventDefault();let n=num('bamount'),c=$('bcat').value,scope=$('catScope').value,m=$('catMonth').value,p=num('catPct'),cap=num('catCap');if(!c||!nonneg(n)||!nonneg(cap)||!Number.isInteger(p)||p<1||p>100||(scope==='override'&&!validMonth(m)))return toast('入力内容を確認してください');if(scope==='month'){state.cat[c]=n;state.catCarry[c]={mode:$('catCarry').value,pct:p,cap}}else if(scope==='year')state.catYear[c]=n;else{state.catOverride[m]??={};state.catOverride[m][c]=n}state.catExcluded=state.catExcluded.filter(x=>x!==c);if($('catExclude').checked)state.catExcluded.push(c);if(scope==='override'){ensureCarryStart(m);view=monthDate(m)}else ensureCarryStart();save()};
 function renderBudget(){let [a,b]=period(),key=monthKey(view),y=key.slice(0,4),year=annualBudget(y),total=spend(y+'-01-01',(+y+1)+'-01-01'),e=effective(key);$('monthly').value=state.monthly;$('yearly').value=state.yearly;$('startDay').value=state.startDay;$('weekly').value=state.weekly;$('daily').value=state.daily;$('dayStart08').max=now();$('dayStart08').value=state.dayStart08&&state.dayStart08<=now()?state.dayStart08:initialDay08(state);$('yearMode').value=state.yearMode;$('carryMode').value=state.carry.mode;$('carryPct').value=state.carry.pct;$('carryCap').value=state.carry.cap;$('warn').checked=state.warn;$('overrideMonth').value=key;$('overrideAmount').value=state.overrides[key]??state.monthly;$('catMonth').value=key;$('shortBudget').innerHTML=shortBudgetHTML();$('overrideList').innerHTML=Object.entries(state.overrides).sort().map(([m,n])=>`<div class="entry"><span>${esc(m)}　${money(n)}</span><button data-override="${esc(m)}">解除</button></div>`).join('');$('catList').innerHTML=`<div class="notice">${esc(a)} 〜 ${esc(addDays(b,-1))}<br>月間残額：${e.enabled?money(e.total-spend(a,b))+' ／ 消化率 '+usedRC(spend(a,b),e.total):'未設定'} ${state.warn&&e.enabled&&spend(a,b)>e.total?'<span class="bad">超過</span>':''}<br>年間予算残額：${year?money(year-total)+' ／ 消化率 '+usedRC(total,year):'未設定'} ${state.warn&&year&&total>year?'<span class="bad">超過</span>':''}<br><small>繰り越し計算開始月：${esc(state.carryStart||'未設定')}（過去の変更も再計算）</small></div>`+state.catMeta.expense.map(z=>z.name).map(c=>{let m=effective(key,c),v=spend(a,b,c),yn=ownBudgetRC(state.catYear,c)||0,yv=spend(y+'-01-01',(+y+1)+'-01-01',c),excluded=state.catExcluded.some(p=>catMatches(c,p));return m.enabled||yn||excluded?`<div class="entry"><div style="flex:1"><strong>${esc(c)} ${excluded?'（予算対象外）':''}</strong>${m.enabled?bar(v,m.total)+`<div class="muted">月 ${money(v)} / ${money(m.total)} ・残り ${money(m.total-v)} ・消化率 ${usedRC(v,m.total)} ・繰越 ${money(m.carry)} ${state.warn&&v>m.total?'<span class="bad">超過</span>':''}</div>`:''}${yn?`<div class="muted">年 ${money(yv)} / ${money(yn)} ・残り ${money(yn-yv)} ・消化率 ${usedRC(yv,yn)} ${state.warn&&yv>yn?'<span class="bad">超過</span>':''}</div>`:''}</div><button data-cat="${esc(c)}">変更</button></div>`:''}).join('')}
@@ -1469,7 +1698,7 @@ function renderAnalysis(){
  el.innerHTML='<option value="">すべて</option>'+[...items].map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');el.value=items.has(old)?old:'';
  let mode=$('analysisMode').value,cat=$('analysisCat').value,r=analysisRange();$('analysisAnchorLabel').hidden=mode==='custom';$('analysisFromLabel').hidden=$('analysisToLabel').hidden=mode!=='custom';for(let id of ['analysisPrev','analysisNext'])$(id).disabled=!r;if(!r){$('analysisPeriod').textContent='有効な期間を入力してください。';for(let id of ['analysisTotals','analysisCompare','breakdown','periodTrend','history','analysisStats'])$(id).innerHTML='';return}let [a,b]=r,v=selectedEntries(a,b,cat),t=totals(v),[prev,last]=compareRanges(a,b,mode),p=totals(selectedEntries(...prev,cat)),l=totals(selectedEntries(...last,cat));$('analysisPeriod').textContent=`${a} 〜 ${addDays(b,-1)}（確定収支・${diff(a,b)}日間）`;$('analysisTotals').innerHTML=card('収入',t.inc,'inc')+card('支出',t.exp,'bad')+card('収支差額',t.inc-t.exp,t.inc>=t.exp?'good':'bad')+card('1日平均支出',t.exp/diff(a,b));let names=mode==='month'?['前予算期間','前年同予算期間']:mode==='year'?['前年','前年同期間']:['直前期間','前年同期間'];$('analysisCompare').innerHTML=`<p class="muted">比較：${names[0]} ${prev[0]}〜${addDays(prev[1],-1)}${mode==='year'?'':` ／ ${names[1]} ${last[0]}〜${addDays(last[1],-1)}`}</p><table class="comparetable"><thead><tr><th>項目</th><th>${names[0]}</th><th>増減</th>${mode==='year'?'':`<th>${names[1]}比</th>`}</tr></thead><tbody>${[['収入',t.inc,p.inc,l.inc],['支出',t.exp,p.exp,l.exp],['収支差額',t.inc-t.exp,p.inc-p.exp,l.inc-l.exp]].map(([n,x,y,z])=>`<tr><td>${n}</td><td>${money(y)}</td><td>${money(x-y)}<br><small>${pctChange(x,y)}</small></td>${mode==='year'?'':`<td>${money(x-z)}<br><small>${pctChange(x,z)}</small></td>`}</tr>`).join('')}</tbody></table><p class="muted">比較元が0円の場合は増減率を表示しません。進行中の期間も全期間同士で比較します。</p>`;let group=new Map();v.filter(x=>x.type==='expense').forEach(x=>group.set(x.category,(group.get(x.category)||0)+x.amount));let colors=['#23877a','#4986c7','#cf8b30','#ba5470','#8b79c1','#579750','#7a8a9e','#b76d45'],parts=[...group].sort((x,y)=>y[1]-x[1]),pos=0;let stops=parts.map(([c,n],i)=>{let start=pos;pos+=n/t.exp*100;return `${colors[i%colors.length]} ${start}% ${pos}%`});$('breakdown').innerHTML=t.exp?`<div class="piechart" role="img" aria-label="カテゴリー別支出の円グラフ" style="background:conic-gradient(${stops.join(',')})"></div>${parts.map(([c,n],i)=>`<div class="chartrow"><span><span style="color:${colors[i%colors.length]}">●</span> ${esc(c)}</span>${bar(n,t.exp)}<strong>${money(n)} <small>${(n/t.exp*100).toFixed(1)}%</small></strong></div>`).join('')}`:'<p class="empty">支出記録がありません。</p>';$('periodTrend').innerHTML=lineChart(trendBuckets(a,b,cat));let endKey=monthOf(addDays(b,-1)),months=Array.from({length:12},(_,i)=>{let m=shiftMonth(endKey,i-11),[a,b]=periodFor(m),t=totals(selectedEntries(a,b,cat)),budget=effective(m,cat||undefined),spent=spend(a,b,cat||undefined);return {label:m,...t,budget:budget.enabled?budget.total:null,spent}}),max=Math.max(1,...months.flatMap(x=>[x.inc,x.exp,x.budget||0,x.spent]));$('history').innerHTML='<p class="muted">青：収入　赤：全支出　緑：有効予算　予算対象支出は数値で表示</p>'+months.map(x=>`<div class="chartrow"><span>${x.label}</span><div><div class="bar"><span style="background:var(--blue);width:${x.inc/max*100}%"></span></div><div class="bar"><span style="background:var(--red);width:${x.exp/max*100}%"></span></div>${x.budget!==null?bar(x.budget,max):''}</div><div class="muted"><div>収 ${money(x.inc)}</div><div>支 ${money(x.exp)}</div><div>予 ${x.budget===null?'未設定':money(x.budget)}</div>${x.budget!==null?`<div>対象 ${money(x.spent)} ／ 差 ${money(x.budget-x.spent)}</div>`:''}</div></div>`).join('');let sorted=months.slice().sort((x,y)=>x.exp-y.exp),avg=sum(months,x=>x.exp)/12;$('analysisStats').innerHTML=`<div class="notice">12期間平均支出：${money(avg)}<br>最多：${sorted.at(-1).label} ${money(sorted.at(-1).exp)} ／ 最少：${sorted[0].label} ${money(sorted[0].exp)}<br><small>記録のない月（0円）も含む。進行中の月は途中経過です。</small></div>`}
 function init04(){calSelected=now();calMonth=calSelected.slice(0,7);$('analysisAnchor').value=now();$('analysisFrom').value=now().slice(0,7)+'-01';$('analysisTo').value=now();$('calPrev').onclick=()=>moveCalendar(-1);$('calNext').onclick=()=>moveCalendar(1);$('calToday').onclick=()=>{calSelected=now();calMonth=calSelected.slice(0,7);renderCalendar()};$('calGrid').onclick=e=>{let d=e.target.closest('[data-day]')?.dataset.day;if(d){calSelected=d;renderCalendar()}};$('calDetail').onclick=e=>{let el=e.target.closest('button');if(!el)return;let {calact,act,id}=el.dataset;if(calact==='add'){clearEntry();$('edate').value=calSelected;show('entry')}else if(calact==='repeat')show('recurring');else if(act)$('recordList').onclick(e)};for(let id of ['analysisMode','analysisAnchor','analysisFrom','analysisTo','analysisCat'])$(id).addEventListener('change',renderAnalysis);let move=n=>{let r=analysisRange();if(!r)return;let [a,b]=r,m=$('analysisMode').value;if(m==='custom'){let len=diff(a,b),from=addDays(a,n*len),to=addDays(b,n*len-1);if(!iso(from)||!iso(to))return toast('表示できる期間の範囲外です。');$('analysisFrom').value=from;$('analysisTo').value=to}else{let d=m==='month'?monthStart(shiftMonth(monthOf(a),n)):m==='year'?shiftYear(a,n):addDays(a,n*diff(a,b));if(!iso(d))return toast('表示できる期間の範囲外です。');$('analysisAnchor').value=d}renderAnalysis()};$('analysisPrev').onclick=()=>move(-1);$('analysisNext').onclick=()=>move(1);$('analysisToday').onclick=()=>{$('analysisAnchor').value=now();$('analysisFrom').value=now().slice(0,7)+'-01';$('analysisTo').value=now();renderAnalysis()}}
-function render(){document.body.dataset.theme=state.theme;$('theme').value=state.theme;if(active==='home')renderHome();if(active==='entry')annualOptions('eannual',$('etype').value);if(active==='recurring')annualOptions('rannual',$('rtype').value);if(active==='records')renderRecords();if(active==='budget'){renderBudget();loadCat();budgetPage10(panel10||(autoEnabled10()||!state.monthly&&!state.daily&&!baseFor(currentKey())?'auto':'manual'))}if(active==='recurring')renderRecurring();if(active==='annual')renderAnnual();if(active==='goals')renderGoals();if(active==='analysis')renderAnalysis();if(active==='calendar')renderCalendar()}
+function render(){document.body.dataset.theme=state.theme;$('theme').value=state.theme;if(active==='home'||active==='facts14')renderHome();if(active==='entry')annualOptions('eannual',$('etype').value);if(active==='recurring')annualOptions('rannual',$('rtype').value);if(active==='records')renderRecords();if(active==='budget'){renderBudget();loadCat();budgetPage10(panel10||(autoEnabled10()||!state.monthly&&!state.daily&&!baseFor(currentKey())?'auto':'manual'))}if(active==='recurring')renderRecurring();if(active==='annual')renderAnnual();if(active==='goals')renderGoals();if(active==='analysis')renderAnalysis();if(active==='calendar')renderCalendar()}
 $('dashboard').onclick=e=>{if(e.target.dataset.tab==='budget')panel10='manual';if(e.target.dataset.tab)show(e.target.dataset.tab)};function homeShiftRC(n){let m=shiftMonth(monthKey(view),n);if(validMonth(m)){view=monthDate(m);render()}}$('prev').onclick=()=>homeShiftRC(-1);$('next').onclick=()=>homeShiftRC(1);$('today').onclick=()=>{view=monthDate(currentKey());render()};$('theme').onchange=()=>{state.theme=$('theme').value;save()};$('privacy').onclick=()=>{let h=document.body.classList.toggle('hide-money');$('privacy').setAttribute('aria-pressed',String(h));eye12()};
 function download(name,content,type){let u=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
 // Prefix spreadsheet-sensitive strings and escape a literal leading apostrophe.
@@ -1689,17 +1918,50 @@ let pendingPageRC=0;
 function repeatCats(){ $('rcat').innerHTML=categories[$('rtype').value].map(c=>`<option>${esc(c)}</option>`).join('') }$('rtype').onchange=()=>{repeatCats();annualOptions('rannual',$('rtype').value)};function clearRepeat(){pendingPageRC=0;$('repeatForm').reset();$('rid').value='';$('rstart').value=now();repeatCats();annualOptions('rannual',$('rtype').value,'')}$('clearRepeat').onclick=clearRepeat;clearRepeat();
 $('repeatForm').onsubmit=e=>{e.preventDefault();let id=$('rid').value,old=state.recurring.find(r=>r.id===id),r={id:id||uid(),name:$('rname').value.trim(),type:$('rtype').value,category:$('rcat').value,amount:num('ramount'),start:$('rstart').value,interval:$('rinterval').value,step:num('rstep'),mode:$('rmode').value,exclude:$('rtype').value==='expense'&&$('rexclude').checked,paused:old?.paused||false,resume:old?addDays(now(),1):''};if(r.type==='expense'&&$('rannual').value)r.annualId=$('rannual').value;if(!r.name||!r.category||!iso(r.start)||!validMonth(r.start.slice(0,7))||!nonneg(r.amount)||!Number.isInteger(r.step)||r.step<1||r.step>120||(!r.amount&&r.mode==='auto'))return toast('変動額は確認方式にしてください。入力内容を確認してください。');
 if(id&&!old){clearRepeat();return toast('この定期収支は削除されています。')}
-if(state.recurring.some(t=>t.id!==r.id&&['name','type','category','amount','interval','step','start','annualId'].every(k=>t[k]===r[k])))return toast('同じ定期収支が登録済みです。登録済みの内容をご確認ください。');
+if(state.recurring.some(t=>sameRule15(t,r)))return toast('同じ周期の定期収支が登録済みです。別の取引なら名称を変えてください。');
 if(old&&!confirm('変更は明日以降の予定に適用します。登録済み・確認待ちの収支は変わりません。'))return;
 if(!attachExistingRC(r))return;
 if(old)processRecurring();
 upsert('recurring',r);processRecurring();clearRepeat();save()};
+// Normalize cadence without conflating 30/31-day anchors or a month with 30 days.
+function sameRule15(t,r){
+ if(t.id===r.id||!['name','type','category','amount','annualId'].every(k=>t[k]===r[k]))return false;
+ const stride=x=>x.step*(x.interval==='week'?7:x.interval==='year'?12:1);
+ const daily=x=>x.interval==='day'||x.interval==='week';
+ if(daily(t)!==daily(r)||stride(t)!==stride(r))return false;
+ if(daily(t))return diff(t.start,r.start)%stride(r)===0;
+ const m=d=>Number(d.slice(0,4))*12+Number(d.slice(5,7));
+ return t.start.slice(-2)===r.start.slice(-2)&&(m(t.start)-m(r.start))%stride(r)===0
+}
+// Deleting a rule intentionally keeps its journal and confirmation list.
+// Never rewrite those entries or infer an identity from the amount alone.
+function priorBookings15(r){
+ const live=new Set(state.recurring.map(x=>x.id)),days=new Set();
+ function check(x,key,name){
+  if(!key||live.has(key.slice(0,-11))||key.slice(-10)!==x.date||name!==r.name||
+     x.type!==r.type||x.category!==r.category||x.annualId!==r.annualId||
+     (r.amount&&x.amount!==r.amount&&x.plannedAmountRC!==r.amount))return;
+  if(Object.hasOwn(state.processed,r.id+'@'+x.date)||!occurrences(r,x.date,addDays(x.date,1)).length)return;
+  days.add(x.date)
+ }
+ for(const e of state.entries)check(e,e.repeatKey,e.memo);
+ for(const p of state.pending)check(p,p.key,p.name);
+ return days
+}
 function attachExistingRC(r){
  if(r.paused)return true;
+ const prior=priorBookings15(r);
+ if(prior.size){
+  const sample=[...prior].sort().slice(0,3).join('、')+(prior.size>3?' ほか':'');
+  if(!confirm('以前の定期収支「'+r.name+'」に同じ日の記録・確認待ちがあります。\n'+sample+'\n既存の内容を残し、重複する'+prior.size+'日分は新たに登録しないようにしますか？')){
+   if(!confirm('別の取引として同じ日に追加しますか？ 金額が重複します。キャンセルで登録を中止します。'))return false;
+   prior.clear()
+  }
+ }
  const matches=new Map(),splitDates10=new Set();
  for(const e of state.entries){
    const chosen13=matches.get(e.date);
-   if(e.repeatKey||chosen13&&(!r.amount||chosen13[0].amount===r.amount)||e.date<r.start||(r.resume&&e.date<r.resume))continue;
+   if(e.repeatKey||prior.has(e.date)||chosen13&&(!r.amount||chosen13[0].amount===r.amount)||e.date<r.start||(r.resume&&e.date<r.resume))continue;
    const p=snapshot(r,e.date);
    const revised13=r.amount>0&&e.amount!==p.amount&&e.type===p.type&&e.category===p.category&&
     !(e.annualId&&p.annualId&&e.annualId!==p.annualId);
@@ -1709,7 +1971,7 @@ function attachExistingRC(r){
  }
  const separate10=[...splitDates10].filter(d=>!matches.has(d));
  if(separate10.length&&!confirm('日割り中の収支に、年間支出や予算対象外の定期収支は紐付けできません。'+separate10.length+'日分を別々に登録すると、同日の金額が重複します。続けますか？'))return false;
- if(!matches.size)return true;
+ if(!matches.size&&!prior.size)return true;
  // Confirm changed prices separately. Stage choices until both groups are approved.
  const same13=[],changed13=[];
  for(const [d,[e,p]] of matches)(p.amount&&p.amount!==e.amount?changed13:same13).push(d);
@@ -1722,6 +1984,7 @@ function attachExistingRC(r){
   if(!confirm('この'+dates.length+'件を別の収支として登録しますか？ 同日の金額が重複します。キャンセルで操作を中止します。'))return false;
   for(const d of dates)matches.delete(d)
  }
+ for(const day of prior)state.processed[r.id+'@'+day]=true;
  for(const [e,p] of matches.values()){
    e.repeatKey=p.key;
    if(p.annualId&&!e.annualId)e.annualId=p.annualId;
@@ -1755,7 +2018,7 @@ function refreshDayRC(){
  if(changed&&monthKey(view)===monthOf(lastDayRC))view=monthDate(currentKey());
  lastDayRC=today;
  if(refreshAllRecurring()){persistQuiet();render()}
- else if(changed&&(['home','goals','annual','calendar','reports'].includes(active)||active==='budget'&&panel10==='auto'))render();
+ else if(changed&&(['home','facts14','goals','annual','calendar','reports'].includes(active)||active==='budget'&&panel10==='auto'))render();
 }
 document.addEventListener('visibilitychange',refreshDayRC);
 setInterval(refreshDayRC,60000);
@@ -1834,7 +2097,7 @@ let oldRender=render;render=function(){oldRender();if(active==='books')renderBoo
 const homeNames={summary:'確定収支・収支差額',budget:'月間予算・自由使用額',short:'日間・週間予算',pending:'確認待ち定期収支',reserve:'年間積立・収支見込み',goals:'貯蓄目標',recent:'最近の収支',breakdown:'支出内訳',calendar:'今後の予定'};
 const defaultLayout=()=>({font:'normal',mode:'detail',order:Object.keys(homeNames),hidden:['breakdown','calendar']});
 function prefs06(){let p=state.layout06;if(!p||typeof p!=='object')p={};let d=defaultLayout();let order=Array.isArray(p.order)?p.order.filter(x=>Object.hasOwn(homeNames,x)):[];state.layout06={font:['small','normal','large'].includes(p.font)?p.font:d.font,mode:['simple','detail'].includes(p.mode)?p.mode:d.mode,order:[...new Set([...order,...d.order])],hidden:Array.isArray(p.hidden)?p.hidden.filter(x=>Object.hasOwn(homeNames,x)):d.hidden};return state.layout06}
-for(let [id,label] of [['simulate','試算'],['reports','報告書']]){let b=document.createElement('button');b.dataset.tab=id;b.textContent=label;$('nav').insertBefore(b,$('nav').querySelector('[data-tab="settings"]'))}
+
 let home05=renderHome;renderHome=function(){home05();let d=$('dashboard'),nodes=[...d.children],grids=nodes.filter(e=>e.classList.contains('grid')),parts={summary:grids[0],reserve:grids[1]};for(let e of nodes){let h=e.querySelector('h3')?.textContent;if(h==='月間予算')parts.budget=e;else if(h==='今日・今週の予算')parts.short=e;else if(h==='貯蓄目標')parts.goals=e;else if(h==='最近の収支')parts.recent=e;else if(e.classList.contains('notice')&&e.textContent.includes('確認待ち'))parts.pending=e}let [a,b]=period(),g=new Map();for(let x of entries(a,b,'actual','expense'))g.set(x.category,(g.get(x.category)||0)+x.amount);let total=sum([...g.values()],x=>x);function block(html){let e=document.createElement('div');e.className='panel';e.innerHTML=html;return e}parts.breakdown=block('<h3>支出内訳</h3>'+([...g].sort((x,y)=>y[1]-x[1]).map(([n,v])=>`<div class="row"><span>${esc(n)}</span><strong>${money(v)}</strong></div>${bar(v,total)}`).join('')||'<p class="muted">支出なし</p>'));let pl=[...entries(a,b,'planned'),...projected(a,b)].filter(x=>x.date>=now()).sort((x,y)=>x.date.localeCompare(y.date));parts.calendar=block('<div class="row"><h3>今後の予定</h3><button data-tab="calendar">カレンダー</button></div>'+(pl.slice(0,5).map(x=>`<div class="row"><span>${esc(x.date)} ${esc(x.name||x.category||'予定')}</span><strong>${money(x.amount)}</strong></div>`).join('')||'<p class="muted">予定なし</p>'));let p=prefs06();for(let k of p.order){let el=parts[k];if(!el)continue;let w=document.createElement('div');w.className='homeblock';w.dataset.home=k;w.hidden=p.mode==='simple'?!['summary','budget','pending','recent'].includes(k):p.hidden.includes(k);w.append(el);d.append(w)}let btn=document.createElement('div');btn.className='actions sectiongap';btn.innerHTML='<button class="primary" data-tab="entry">＋ 収支入力</button><button data-tab="settings">表示設定</button>';d.append(btn)};
 function renderLayout06(){let p=prefs06();$('font06').value=p.font;$('mode06').value=p.mode;$('layout06').innerHTML=p.order.map((k,i)=>`<div class="customrow"><label><input type="checkbox" data-vis="${k}" ${p.hidden.includes(k)?'':'checked'}>${homeNames[k]}</label><button data-layout="${k}" data-dir="-1" ${i===0?'disabled':''} aria-label="上へ">↑</button><button data-layout="${k}" data-dir="1" ${i===p.order.length-1?'disabled':''} aria-label="下へ">↓</button></div>`).join('')}
 $('font06').onchange=()=>{prefs06().font=$('font06').value;save()};$('mode06').onchange=()=>{prefs06().mode=$('mode06').value;save()};$('layout06').onchange=e=>{let k=e.target.dataset.vis;if(!k)return;let p=prefs06();p.hidden=p.hidden.filter(x=>x!==k);if(!e.target.checked)p.hidden.push(k);save()};$('layout06').onclick=e=>{let k=e.target.dataset.layout;if(!k)return;let p=prefs06(),i=p.order.indexOf(k),j=i+Number(e.target.dataset.dir);if(j>=0&&j<p.order.length){[p.order[i],p.order[j]]=[p.order[j],p.order[i]];save()}};$('layoutReset').onclick=()=>{state.layout06=defaultLayout();save()};
@@ -1856,7 +2119,7 @@ function forecastRC(r){
    if(last<a)n=0;
    else if(last<b)n=Math.min(n,monthCount(a>now()?a:now(),last))
   }
-  const installment=reserve(x);
+  const installment=year?reserve(x):reserveAtPeriod15(x,a,b);
   let need=installment*n;
   if(year&&n){
    const left=Math.max(0,x.cost-annualBalance(x)-paymentDueRC(x));
@@ -1879,14 +2142,14 @@ function forecastPanelRC(r){
  }).join('');
  return `<div class="panel"><h3>${r.year?'年間':'月間'}収支見込み</h3>
  <p>未確定の収入 ${money(p.inc)} ／ 支出 ${money(p.exp)}<br>確定分を含む収支 ${money(net)} ／ 積立必要額 ${money(reserveTotal)}<br>積立考慮後の余剰金 <strong>${money(after)}</strong></p>
- <p class="muted">定期収支を含み、未定額は0円で試算します。積立は実支出と区別し、期間内に紐付けた支出・予定と重なる分を差し引きます。${r.year?'現在の残高で年内の残り'+months+'カ月分を試算します。期限方式は支払月までです。':'現在の残高で1カ月分を試算します。'}</p>
+ <p class="muted">定期収支を含み、未定額は0円で試算します。積立は実支出と区別し、期間内に紐付けた支出・予定と重なる分を差し引きます。${r.year?'現在の残高で年内の残り'+months+'カ月分を試算します。期限方式は支払月までです。':'現在の残高で試算します。期限方式は当月分を今日、翌月以降を各月1日に割り当て、最終回は不足額までとします。'}</p>
  <h3>予定と実績の比較</h3>${details||'<p>比較できる確定記録がありません。</p>'}
  <p class="muted">当初の予定金額を保存した確定記録のみ、確定日で集計します。</p></div>`
 }
 function reportRange(){let m=$('reportMonth').value;if(!validMonth(m))return null;let y=m.slice(0,4);return $('reportType').value==='year'?{key:'y'+y,a:y+'-01-01',b:(+y+1)+'-01-01',m,y,year:true}:{key:'m'+m,a:periodFor(m)[0],b:periodFor(m)[1],m,y,year:false}}
 function closed06(){if(!state.closed06||typeof state.closed06!=='object'||Array.isArray(state.closed06))state.closed06={};return state.closed06}function reportData(r){let {a,b,m,y,year}=r,t=totals(entries(a,b,'actual')),sp=spend(a,b),e=effective(m),budget=year?annualBudget(y):e.total,enabled=year?budget>0:e.enabled;let prior=year?[String(+y-1)+'-01-01',y+'-01-01']:periodFor(shiftMonth(m,-1)),last=year?prior:periodFor(shiftMonth(m,-12));return {t,sp,budget,enabled,prior:totals(entries(...prior,'actual')),last:totals(entries(...last,'actual')),carry:year?null:effective(shiftMonth(m,1)).carry}}
 function reportDefaultRC(){return $('reportType').value==='year'?now().slice(0,7):currentKey()}
-function renderReport(){if(!$('reportMonth').value)$('reportMonth').value=reportDefaultRC();$('reportNow').textContent=$('reportType').value==='year'?'今年':'今月';let r=reportRange();if(!r){$('reportResult').textContent='対象月を選択してください';$('reportClose').disabled=true;return}let {a,b,key,year}=r,d=reportData(r),{t,sp,budget,enabled,prior,last,carry}=d,manual=closed06()[key],ended=b<=now();$('reportClose').disabled=ended||a>now();$('reportClose').textContent=manual?'手動締めを解除':'手動締め';let group=new Map();for(let x of entries(a,b,'actual','expense'))group.set(x.category,(group.get(x.category)||0)+x.amount);let goals=state.goals.map(g=>{let today=now(),h=g.history.reduce((last,x)=>x.date<b&&x.date<=today&&(!last||last.date<=x.date)?x:last,null);return h?`<div class="row"><span>${esc(g.name)}（${esc(h.date)}）</span><strong>${money(h.amount)} / ${money(g.amount)}・${(h.amount<g.amount?Math.min(99.9,100*h.amount/g.amount):100*h.amount/g.amount).toFixed(1)}%</strong></div>`:''}).filter(Boolean).join('');$('reportResult').innerHTML=`<div class="panel"><h2>${year?'年間':'月間'}収支報告書</h2><p>${esc(books.find(x=>x.id===bookId)?.name||'')} ／ ${a} 〜 ${addDays(b,-1)}</p><p class="muted">${manual?'手動締め：'+esc(manual):ended?'期間終了・自動締め':'集計中'} ／ 作成日 ${now()}（最新記録から再計算）</p><div class="grid">${card('確定収入',t.inc,'inc')}${card('確定支出',t.exp,'bad')}${card('収支差額',t.inc-t.exp,t.inc>=t.exp?'good':'bad')}${card('予算対象支出',sp)}</div></div>${forecastPanelRC(r)}<div class="panel"><h3>予算達成状況</h3>${enabled?`<p>有効予算 ${money(budget)} ／ 対象支出 ${money(sp)} ／ 残額 ${money(budget-sp)}</p>${bar(sp,budget)}<p>${sp<=budget?'予算内':'予算超過'}</p>`:'<p>予算未設定</p>'}${carry!==null?`<p>翌期への有効繰り越し額：${money(carry)}（現時点の設定による）</p>`:''}</div><div class="panel"><h3>カテゴリー別支出</h3>${[...group].sort((x,y)=>y[1]-x[1]).map(([k,n])=>`<div class="row"><span>${esc(k)}</span><strong>${money(n)}</strong></div>${bar(n,t.exp)}`).join('')||'<p>支出なし</p>'}</div><div class="panel"><h3>前期・前年比較</h3><table class="reporttable"><thead><tr><th>項目</th><th>今回</th><th>前${year?'年':'期'}との差</th>${year?'':'<th>前年同期間との差</th>'}</tr></thead><tbody>${[['収入',t.inc,prior.inc,last.inc],['支出',t.exp,prior.exp,last.exp],['収支差額',t.inc-t.exp,prior.inc-prior.exp,last.inc-last.exp]].map(([k,n,p,l])=>`<tr><td>${k}</td><td>${money(n)}</td><td>${money(n-p)}</td>${year?'':`<td>${money(n-l)}</td>`}</tr>`).join('')}</tbody></table></div><div class="panel"><h3>貯蓄目標の進捗</h3>${goals||'<p>対象期間末までの履歴なし</p>'}<p class="muted">目標額は現在設定、貯蓄額は期間末以前の最新履歴。</p></div>`}
+function renderReport(){if(!$('reportMonth').value)$('reportMonth').value=reportDefaultRC();$('reportNow').textContent=$('reportType').value==='year'?'今年':'今月';let r=reportRange();if(!r){$('reportResult').textContent='対象月を選択してください';$('reportClose').disabled=true;return}let {a,b,key,year}=r,d=reportData(r),{t,sp,budget,enabled,prior,last,carry}=d,manual=closed06()[key],ended=b<=now();$('reportClose').disabled=ended||a>now();$('reportClose').textContent=manual?'手動締めを解除':'手動締め';let group=new Map();for(let x of entries(a,b,'actual','expense'))group.set(x.category,(group.get(x.category)||0)+x.amount);let goals=state.goals.map(g=>{let today=now(),h=g.history.reduce((last,x)=>x.date<b&&x.date<=today&&(!last||last.date<=x.date)?x:last,null);return h?`<div class="row"><span>${esc(g.name)}（${esc(h.date)}）</span><strong>${money(h.amount)} / ${money(g.amount)}・${(h.amount<g.amount?Math.min(99.9,100*h.amount/g.amount):100).toFixed(1)}%</strong></div>`:''}).filter(Boolean).join('');$('reportResult').innerHTML=`<div class="panel"><h2>${year?'年間':'月間'}収支報告書</h2><p>${esc(books.find(x=>x.id===bookId)?.name||'')} ／ ${a} 〜 ${addDays(b,-1)}</p><p class="muted">${manual?'手動締め：'+esc(manual):ended?'期間終了・自動締め':'集計中'} ／ 作成日 ${now()}（最新記録から再計算）</p><div class="grid">${card('確定収入',t.inc,'inc')}${card('確定支出',t.exp,'bad')}${card('収支差額',t.inc-t.exp,t.inc>=t.exp?'good':'bad')}${card('予算対象支出',sp)}</div></div>${forecastPanelRC(r)}<div class="panel"><h3>予算達成状況</h3>${enabled?`<p>有効予算 ${money(budget)} ／ 対象支出 ${money(sp)} ／ 残額 ${money(budget-sp)}</p>${bar(sp,budget)}<p>${sp<=budget?'予算内':'予算超過'}</p>`:'<p>予算未設定</p>'}${carry!==null?`<p>翌期への有効繰り越し額：${money(carry)}（現時点の設定による）</p>`:''}</div><div class="panel"><h3>カテゴリー別支出</h3>${[...group].sort((x,y)=>y[1]-x[1]).map(([k,n])=>`<div class="row"><span>${esc(k)}</span><strong>${money(n)}</strong></div>${bar(n,t.exp)}`).join('')||'<p>支出なし</p>'}</div><div class="panel"><h3>前期・前年比較</h3><table class="reporttable"><thead><tr><th>項目</th><th>今回</th><th>前${year?'年':'期'}との差</th>${year?'':'<th>前年同期間との差</th>'}</tr></thead><tbody>${[['収入',t.inc,prior.inc,last.inc],['支出',t.exp,prior.exp,last.exp],['収支差額',t.inc-t.exp,prior.inc-prior.exp,last.inc-last.exp]].map(([k,n,p,l])=>`<tr><td>${k}</td><td>${money(n)}</td><td>${money(n-p)}</td>${year?'':`<td>${money(n-l)}</td>`}</tr>`).join('')}</tbody></table></div><div class="panel"><h3>貯蓄目標の進捗</h3>${goals||'<p>対象期間末までの履歴なし</p>'}<p class="muted">目標額は現在設定、貯蓄額は期間末以前の最新履歴。</p></div>`}
 $('reportMonth').onchange=renderReport;
 $('reportType').onchange=()=>{let oldDefault=$('reportType').value==='year'?currentKey():now().slice(0,7);if($('reportMonth').value===oldDefault)$('reportMonth').value=reportDefaultRC();renderReport()};
 $('reportNow').onclick=()=>{$('reportMonth').value=reportDefaultRC();renderReport()};$('reportClose').onclick=()=>{let r=reportRange();if(!r||r.b<=now()||r.a>now())return;let c=closed06();if(c[r.key])delete c[r.key];else if(confirm('現在の期間を手動締めしますか？ 後から修正できます。'))c[r.key]=now();else return;save()};$('reportPrint').onclick=()=>{if(reportRange()){if(document.body.classList.contains('hide-money'))return toast('印刷前に金額を表示してください。');renderReport();window.print()}};
@@ -1905,7 +2168,7 @@ async function open07(o,key,kind){checkSeal07(o,kind);return dec07.decode(await 
 let sec07={pin:null,encrypt:false,timeout:5}, key07=null,salt07=null,lastRaw07=null,ready07=false,busy07=false,locking07=false,stale07=false,queue07=Promise.resolve(true),lastActivity07=Date.now(),failed07=false,initial07=null,pending07=0;
 const lockedConfig07=()=>!!(sec07.pin||sec07.encrypt);
 function message07(msg){$('lockMessage07').textContent=msg}
-function overlay07(on){document.body.classList.toggle('vault-locked',on);for(let el of document.querySelectorAll('body>header,body>nav,body>main'))el.inert=on;$('lock07').hidden=!on; if(on){$('toast').style.display='none';for(let el of document.querySelectorAll('input[type=password]'))el.value=''}}
+function overlay07(on){if(on)setMenu12(false);document.body.classList.toggle('vault-locked',on);for(let el of document.querySelectorAll('body>header,body>nav,body>main'))el.inert=on;$('lock07').hidden=!on; if(on){$('toast').style.display='none';for(let el of document.querySelectorAll('input[type=password]'))el.value=''}}
 function parseVault07(raw){let v=JSON.parse(raw);if(v?.format!=='tim-vault-07'||typeof v.security?.encrypt!=='boolean'||![0,1,3,5,10,15,30,60].includes(v.security.timeout))throw Error('format');let p=v.security.pin;if(p!==null&&(!p||typeof p.salt!=='string'||typeof p.hash!=='string'||un6407(p.salt).length!==16||un6407(p.hash).length!==32))throw Error('format');if(v.security.encrypt)checkSeal07(v.payload,'vault');else if(!v.payload)throw Error('format');return v}
 
 // RC03: hold the origin's writer lock only for the final compare-and-set.
@@ -1928,7 +2191,7 @@ function reload02(){
 }
 $('saveReload02').onclick=$('lockReload02').onclick=reload02;
 $('saveAgain02').onclick=async()=>{if(!busy07&&!pending07&&!locking07&&!stale07&&await saveQueue07(true))render()};
-$('saveRescue02').onclick=()=>{if(!busy07&&!locking07){show('settings');$('export').scrollIntoView({block:'center'})}};
+$('saveRescue02').onclick=()=>{if(!busy07&&!locking07){show('settings');$('export').closest('details.fold14').open=true;$('export').scrollIntoView({block:'center'})}};
 function conflict02(){
  stale07=true;storageOK=false;
  if(pending07)failed07=true;
@@ -2109,8 +2372,30 @@ window.addEventListener('storage',e=>{
 window.addEventListener('beforeunload',e=>{if(failed07||pending07||busy07){e.preventDefault();e.returnValue=''}});
 $('export').onclick=()=>{if(sec07.encrypt&&!confirm('暗号化されていないJSONを出力します。安全な場所に保存してください。続けますか？'))return;download('time_is_money_all_'+now()+'.json',JSON.stringify(envelope(),null,2),'application/json')};const csv07=$('csv').onclick;$('csv').onclick=()=>{if(!sec07.encrypt||confirm('CSVには暗号化がありません。出力しますか？'))csv07()};
 $('backupEncrypt07').onclick=async()=>{if(busy07||locking07)return;let p=$('backupPass07').value;if(!canCrypto())return toast('この環境では暗号機能を利用できません。');if(p.length<12||p!==$('backupConfirm07').value)return toast('12文字以上のパスワードと確認を入力してください。');busy07=true;holdUI07(true);try{let snapshot=JSON.stringify(envelope()),salt=b6407(bytes07(16)),k=await derive07(p,salt,'backup'),v=await seal07(snapshot,k,salt,'backup');download('time_is_money_encrypted_'+now()+'.json',JSON.stringify(v),'application/json');toast('暗号化バックアップを作成しました。')}catch(e){toast('バックアップを作成できませんでした。')}finally{busy07=false;holdUI07(false);$('backupPass07').value=$('backupConfirm07').value=''}};
-$('file').onchange=async()=>{let f=$('file').files[0];if(!f||busy07||locking07||stale07||!ready07)return;busy07=true;holdUI07(true);try{if(f.size>33554432)return toast('JSONファイルの上限は32MBです。');let s=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer()));if(s.kind==='backup'){if(!canCrypto())return toast('この環境では暗号化バックアップを復元できません。');checkSeal07(s,'backup');let p=$('restorePass07').value;if(!p)throw Error('password');let k=await derive07(p,s.salt,'backup');s=JSON.parse(await open07(s,k,'backup'))}let e=unpack(s);if(confirm('全家計簿をバックアップの内容で置き換えますか？ 現在のセキュリティ設定は維持します。')){await replaceBooksRC(e);toast('バックアップを復元しました。')}}catch(e){
+// Extra checks are restricted to imports. Never discard existing local records
+// on startup if an older version accepted incomplete fields.
+async function checkRestore15(env){
+ for(const book of env.books){
+  for(const x of book.data.entries){
+   if(!x.category.trim()||/[\u0000-\u001f\u007f]/.test(x.category))throw Error('category15');
+   if(!x.receipt08)continue;
+   const image=new Image();
+   try{
+    if(!validReceipt08(x.receipt08))throw Error();
+    const bytes=atob(x.receipt08.split(',')[1]);
+    if(!bytes.endsWith('\xff\xd9'))throw Error();
+    image.src=x.receipt08;
+    await image.decode();
+    if(!image.naturalWidth||!image.naturalHeight)throw Error()
+   }catch{throw Error('receipt15')}
+   finally{image.removeAttribute('src')}
+  }
+ }
+}
+$('file').onchange=async()=>{let f=$('file').files[0];if(!f||busy07||locking07||stale07||!ready07)return;busy07=true;holdUI07(true);try{if(f.size>33554432)return toast('JSONファイルの上限は32MBです。');let s=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer()));if(s.kind==='backup'){if(!canCrypto())return toast('この環境では暗号化バックアップを復元できません。');checkSeal07(s,'backup');let p=$('restorePass07').value;if(!p)throw Error('password');let k=await derive07(p,s.salt,'backup');s=JSON.parse(await open07(s,k,'backup'))}let e=unpack(s);await checkRestore15(e);if(confirm('全家計簿をバックアップの内容で置き換えますか？ 現在のセキュリティ設定は維持します。')){await replaceBooksRC(e);toast('バックアップを復元しました。')}}catch(e){
  if(e.message==='rollbackFailed')return;
+ if(e.message==='category15')return toast('カテゴリーが空欄か、不正な文字が含まれています。家計簿は変更していません。');
+ if(e.message==='receipt15')return toast('読み込めないレシート画像があります。家計簿は変更していません。');
  toast(e.message==='restore'?'復元後の表示に失敗したため、復元前の家計簿に戻しました。':e.message==='storage'?'保存できないため復元を中止しました。現在の家計簿は維持されています。':'復元できません。ファイル形式・暗号化パスワードを確認してください。')}finally{busy07=false;holdUI07(false);$('file').value='';$('restorePass07').value=''}};
 // v1.0 RC03 additions: receipt data, CSV import and backup reminders.
 function validReceipt08(v){return typeof v==='string'&&v.length<=160000&&v.startsWith('data:image/jpeg;base64,/9j/')&&/^data:image\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/.test(v)}
@@ -2158,9 +2443,9 @@ function backupText08(){let days=[0,7,30,90].includes(state.backupInterval08)?st
 $('backupInterval08').onchange=()=>{state.backupInterval08=Number($('backupInterval08').value);save()};
 const down07=download;download=function(name,content,type){down07(name,content,type);if(name.endsWith('.json')&&ready07&&!stale07){for(let b of books)b.data.backupDate08=now();if(!busy07)saveQueue07();else setTimeout(()=>{if(ready07&&!busy07&&!locking07&&!stale07)saveQueue07()},0);if(active==='settings')renderBackup08()}};
 function renderBackup08(){let x=backupText08();$('backupInterval08').value=String(x.days);$('backupStatus08').textContent=x.text+(x.due?' バックアップをおすすめします。':'')+'（ファイルが保存されたことはご自身で確認してください。）'}
-let render07=render;render=function(){render07();if(active==='settings')renderBackup08();if(active==='home'&&backupText08().due){let d=document.createElement('div');d.className='notice';d.textContent='バックアップのお知らせ：設定からJSON保存ができます。';$('dashboard').append(d)}if(active!=='settings')csvClear08()};
+let render07=render;render=function(){render07();if(active==='settings')renderBackup08();if((active==='home'||active==='facts14')&&backupText08().due){let d=document.createElement('div');d.className='notice';d.textContent='バックアップのお知らせ：設定からJSON保存ができます。';$('dashboard').append(d)}if(active!=='settings')csvClear08()};
 // v1.0 RC03: explicit yearly budget copy and data checks.
-const copyPanel09=document.createElement('section');copyPanel09.className='panel';copyPanel09.innerHTML=`<h3>月別予算を翌年へコピー</h3><div class="grid"><label>コピー元の年<input id="copyYear09" type="number" min="1900" max="9997" step="1" value="${now().slice(0,4)}"></label></div><p class="muted">月別の総予算・カテゴリー別予算だけを翌年にコピーします。共通予算と実際の収支は変更しません。</p><button id="copyApply09" type="button">翌年へコピー</button>`;$('budget').append(copyPanel09);
+const copyPanel09=document.createElement('section');copyPanel09.className='panel';copyPanel09.innerHTML=`<h3>月別予算を翌年へコピー</h3><div class="grid"><label>コピー元の年<input id="copyYear09" type="number" min="1900" max="9997" step="1" value="${now().slice(0,4)}"></label></div><p class="muted">月別の総予算・カテゴリー別予算だけを翌年にコピーします。共通予算と実際の収支は変更しません。</p><button id="copyApply09" type="button">翌年へコピー</button>`;$('manualArea10').append(copyPanel09);
 function copyBudgets09(y){let prefix=String(y)+'-',next=String(y+1)+'-',a=Object.entries(state.overrides).filter(([k])=>k.startsWith(prefix)),b=Object.entries(state.catOverride).filter(([k])=>k.startsWith(prefix));for(let [k,v] of a)state.overrides[next+k.slice(5)]=v;for(let [k,v] of b){let dest=next+k.slice(5);state.catOverride[dest]={...(state.catOverride[dest]||{}),...v}}return a.length+b.length}
 $('copyApply09').onclick=()=>{let y=num('copyYear09');if(!Number.isInteger(y)||y<1900||y>9997)return toast('年を確認してください。');let n=Object.keys(state.overrides).filter(k=>k.startsWith(y+'-')).length+Object.keys(state.catOverride).filter(k=>k.startsWith(y+'-')).length;if(!n)return toast('コピー元の月別設定がありません。');if(!confirm(`${y}年の月別予算を${y+1}年へコピーします。同じ月・カテゴリーの既存設定は上書きします。`))return;copyBudgets09(y);save()};
 // Reject unsafe category keys in imported data before they reach object-backed budgets.
@@ -2550,7 +2835,7 @@ function renderTrend10(data){
 
 // Per-book editor and history. The form is never the source of a committed budget.
 let panel10='',periodFocus10='',editing10=false,previewTimer10=0;
-function resetPlanner10(){closeStarter12();$('details12').open=false;
+function resetPlanner10(){document.querySelectorAll('main details.fold14,#sums14,#recordFiltersRC').forEach(d=>d.open=false);closeStarter12();$('dayFold14').open=$('trendFold14').open=false;
  resetStarter11();renderTimeline11(null);renderHistory11(null);$('cycleCustom11').replaceChildren();$('marked11').replaceChildren();
  clearTimeout(previewTimer10);delete $('planBox10').dataset.book;panel10='';periodFocus10='';editing10=false;
  for(const id of ['linesIn10','linesOut10','trend10','preview10','matches10','planOverview10','hero10'])$(id).replaceChildren();
@@ -2607,7 +2892,7 @@ function fillPlan10(){
  $('tripFrom10').value=p.trip?.start||d;$('tripTo10').value=p.trip?.end||addDays(d,6);
  $('planTitle10').textContent=p.on&&state.plan10?'計算条件を変更':'毎日の予算を設定';
  $('savePlan10').textContent=autoEnabled10()?'変更を保存':'この予算で始める';
- $('closePlan10').hidden=!autoEnabled10();
+ $('closePlan10').hidden=!autoEnabled10();editorView14(p);
  planOptions10();previewPlan10()
 }
 function readPlan10(){
@@ -2671,7 +2956,7 @@ function refreshCycle10(travelDate=false){
   box.innerHTML='<div class="row title10"><h3>'+mode+'</h3><button type="button" id="editPlan10">設定を変更</button></div>'+
    '<div class="row cycleNav10"><button type="button" id="previousCycle10" aria-label="前の期間" '+(prev<p.start?'disabled':'')+'>‹</button><b>'+dateRange10(c)+'</b><button type="button" id="nextCycle10" aria-label="次の期間" '+(c.end>=addDays(now(),366)?'disabled':'')+'>›</button></div>'+
    '<div class="cycleTotals10">'+item(through===-1?'開始時の残り':index>=0?'今日使えるお金':'終了時の残り',totalToday)+item('期間の残り予算',c.balance)+item('1日あたりの配分',Math.floor(c.net/c.days))+(c.trip?item('旅行の総予算',c.income):item('先取り貯金の累計',saved))+'</div>'+
-   '<details class="flow10" open><summary>予算の内訳</summary>'+
+   '<details class="flow10"><summary>予算の内訳</summary>'+
    (c.trip?moneyRow10('旅行予算',c.income):moneyRow10('固定収入',c.income)+moneyRow10('固定費',-c.expense)+moneyRow10('先取り貯金',-c.saving)+(p.annual?moneyRow10('年間支出の積立',-c.annual):''))+
    '<div class="total10">'+moneyRow10(c.days+'日間の配分',c.net)+'</div>'+moneyRow10('前の期間からの繰り越し',c.carry)+moneyRow10('臨時収入・分割収入',c.extra)+moneyRow10('変動支出・分割支出',-c.spent)+
    '<div class="total10">'+moneyRow10('期間の残り予算',c.balance)+'</div>'+
@@ -2699,6 +2984,13 @@ function budgetPage10(choice){
   $(id).classList.toggle('active',sel);$(id).setAttribute('aria-pressed',String(sel))
  }
  $('manualInfo10').hidden=!autoEnabled10();
+ const simple=auto&&!state.plan10&&!editing10;
+ $('setup12').hidden=!simple;
+ $('starter11').hidden=!simple;
+ if(simple){
+  $('planBox10').hidden=true;$('activePlan10').hidden=true;
+  startPreview11();renderSpreads10();return
+ }
  if(auto){
   const keepDraft=editing10&&!$('planBox10').hidden&&$('planBox10').dataset.book===bookId;
   if(keepDraft){planOptions10();previewPlan10()}else editPlan10(editing10||!autoEnabled10());
@@ -2711,7 +3003,7 @@ function openPlanner10(edit=false){
 $('chooseAuto10').onclick=()=>{if(panel10!=='auto')budgetPage10('auto')};
 $('chooseManual10').onclick=()=>{if(panel10!=='manual')budgetPage10('manual')};
 $('manualReturn10').onclick=stopAuto10;
-$('closePlan10').onclick=()=>editPlan10(false);
+$('closePlan10').onclick=()=>editPlan10(false);$('allEdit14').onclick=expandEditor14;
 $('addIncome10').onclick=()=>addLine10('income',{},true);
 $('addCost10').onclick=()=>addLine10('expense',{},true);
 $('planForm10').oninput=e=>{
@@ -2762,7 +3054,7 @@ function matchFixed10(p){
 function miniDate10(d){return (+d.slice(5,7))+'/'+(+d.slice(-2))}
 function openBudget10() {
  if(autoEnabled10()||!state.monthly&&!state.daily&&!baseFor(currentKey()))openPlanner10(!autoEnabled10());
- else{panel10='manual';show('budget');focusQuickRC($('daily'));$('daily').select()}
+ else{panel10='manual';show('budget');reveal14($('daily'));focusQuickRC($('daily'));$('daily').select()}
 }
 function clock10(){
  return '<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="14.6"/><path d="M18 8v10l7 4M4 18h2m24 0h2M18 31v1"/></svg>'
@@ -3033,7 +3325,7 @@ function focusTimeline11(day=now()){
  if(iso(day)&&day>=p.start&&day<=addDays(now(),366)&&(day<host.dataset.from||day>host.dataset.to)){
   periodFocus10=day===now()?'':day;refreshCycle10()
  }
- host.pickDay11?.(day,true);
+ $('dayFold14').open=true;host.pickDay11?.(day,true);
  host.scrollIntoView({block:'start',inline:'nearest'})
 }
 function renderTimeline11(c){
@@ -3225,7 +3517,7 @@ $('starterForm11').oninput=startPreview11;
 $('starterForm11').onchange=startPreview11;
 $('setupJump10').onclick=toEditor11;
 $('starterForm11').onsubmit=e=>{
- e.preventDefault();if(!canQuickRC()||state.plan10)return;
+ e.preventDefault();if(!canQuickRC('budget')||$('setup12').hidden||state.plan10)return;
  try{
   const p=starterPlan11();
   if(state.recurring.length||state.pending.length||state.entries.some(x=>x.date>=p.start&&x.status==='actual'&&!x.fixed10&&!x.spread10&&!x.annualId&&!isExcluded(x)&&p.lines.some(l=>l.type===x.type&&l.amount===x.amount))){
@@ -3234,7 +3526,7 @@ $('starterForm11').onsubmit=e=>{
    n.scrollIntoView({block:'center'});
    toast('重複を防ぐため、登録済みの収支をご確認ください。');return
   }
-  runPlan10(p,now(),2);state.plan10=p;resetStarter11();save();window.scrollTo(0,0)
+  runPlan10(p,now(),2);state.plan10=p;resetStarter11();save();show('home')
  }catch(err){toast(err.message)}
 };
 function renderClassicIntro10(){
@@ -3264,7 +3556,7 @@ function dayGraph11(rows){
  }).join('')
 }
 function jumpToDay11(day){
- if(!autoEnabled10()||!canQuickRC())return;
+ if(!autoEnabled10()||!canQuickRC(active==='facts14'?'facts14':'home'))return;
  const p=state.plan10,travel=p.trip&&p.trip.start<=day&&day<=p.trip.end;
  openPlanner10(false);
  if(travel&&!(now()>=p.trip.start&&now()<=p.trip.end)){
@@ -3285,8 +3577,14 @@ function quickSetup11(keepDraft){
 }
 function quickCaption11(){
  const d=$('whenQuick11').value,s=$('memoQuick11').value;
- $('quickDesc11').textContent=(d&&iso(d)&&d!==now()?d.replaceAll('-','/'):'今日')+' ・ '+(s?'メモあり':'メモを追加')
+ const labels=[];
+ if(d&&iso(d)&&d!==now())labels.push(d.replaceAll('-','/'));
+ if(s)labels.push('メモあり');
+ if($('quickFixed10').checked)labels.push('固定額に計上済み');
+ $('quickDesc11').textContent=labels.length?labels.join(' ・ '):'日付・メモ・詳細'
 }
+$('quickFixed10').onchange=quickCaption11;
+$('quickAmountRC').addEventListener('input',function(){this.classList.toggle('long14',this.value.length>9)});
 // Keep the explicit booking date when the user selects yesterday after midnight.
 $('whenQuick11').oninput=()=>{quickDateRC=now();quickCaption11()};
 $('memoQuick11').oninput=quickCaption11;
@@ -3302,22 +3600,129 @@ $('quickSplit11').onclick=()=>{
 };
 
 // The compact view reuses the same amounts as the detailed view.
+// Presentation only. All destinations continue to use the original show/render path.
+const routes14=[
+ ['home','ホーム','M3 10 12 2l9 8v11h-6v-8H9v8H3Z'],
+ ['budget','予算','M20 8H5a2 2 0 0 1 0-4h13v4M3 6v12a2 2 0 0 0 2 2h16V8H5m16 4h-5a2 2 0 0 0 0 4h5'],
+ ['records','収支記録','M4 5v5h5M4 10a8.5 8.5 0 1 1 .6 6M12 7v5l3 2'],
+ ['calendar','カレンダー','M3 6h18v15H3zM7 3v5m10-5v5M3 11h18M8 15h2m4 0h2'],
+ ['settings','設定','M4 6h3m4 0h9M4 12h10m4 0h2M4 18h4m4 0h8M11 6a2 2 0 1 0-4 0 2 2 0 1 0 4 0M18 12a2 2 0 1 0-4 0 2 2 0 1 0 4 0M12 18a2 2 0 1 0-4 0 2 2 0 1 0 4 0']
+];
+const moreRoutes14=[['facts14','月別の家計・内訳'],['entry','詳細入力・お気に入り'],['recurring','固定費・定期収支'],['annual','年間支出'],['goals','貯蓄目標'],['analysis','集計・分析'],['simulate','シミュレーション'],['reports','収支報告書']];
+let menuScroll14=0;
 function navHome12(id){
- document.body.classList.toggle('compact12',id==='home');
  setMenu12(false);
- if(id!=='home'){closeStarter12();$('details12').open=false}
+ document.body.classList.toggle('compact12',id==='home');
+ if(id!=='home')closeStarter12();
+ if(id!=='budget')$('dayFold14').open=$('trendFold14').open=false;
+ if(id==='home')resetQuickRC();
+ for(const b of $('nav').querySelectorAll('button[data-tab]')){
+  if(id===b.dataset.tab)b.setAttribute('aria-current','page');
+  else b.removeAttribute('aria-current')
+ }
 }
-function setMenu12(open){
- $('more12').setAttribute('aria-expanded',String(open));
- $('nav').classList.toggle('menuOpen12',open)
+function setMenu12(open,back=false){
+ const nav=$('nav'),toggle=$('more12');
+ if(open===!nav.hidden)return;
+ if(open)menuScroll14=window.scrollY;
+ toggle.setAttribute('aria-expanded',String(open));
+ toggle.title=open?'閉じる':'メニュー';toggle.setAttribute('aria-label',toggle.title);
+ toggle.querySelector('path').setAttribute('d',open?'M5 5l14 14 M5 19L19 5':'M3 6h18M3 12h18M3 18h18');
+ nav.hidden=!open;
+ document.body.classList.toggle('menu14',open);
+ if(open){
+  const settings=nav.querySelector('button[data-tab="settings"]');
+  settings.querySelector('small')?.remove();
+  if(backupText08().due){
+   const hint=document.createElement('small');
+   hint.textContent='バックアップをおすすめします';settings.append(hint)
+  }
+  $('moreLinks14').open=moreRoutes14.some(([id])=>id===active);
+  window.scrollTo(0,0)
+ }else if(back){
+  toggle.focus({preventScroll:true});window.scrollTo(0,menuScroll14)
+ }
 }
-$('more12').onclick=()=>setMenu12(!$('nav').classList.contains('menuOpen12'));
-document.addEventListener('click',e=>{
- if(!$('nav').contains(e.target)&&!$('more12').contains(e.target))setMenu12(false)
-});
-document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&$('nav').classList.contains('menuOpen12')){setMenu12(false);$('more12').focus()}
-});
+function reveal14(el){for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true}
+function fold14(panel,label){
+ const d=document.createElement('details'),s=document.createElement('summary');
+ d.className='fold14';s.textContent=label;
+ panel.before(d);d.append(s,panel);
+ const title=panel.querySelector(':scope > h3:first-child');
+ if(title&&!title.textContent.includes('RC15'))title.hidden=true;
+ return d
+}
+function foldRecords14(){
+ for(const row of $('recordList').querySelectorAll('.entry')){
+  const actions=row.querySelector('.actions');
+  if(!actions)continue;
+  const d=document.createElement('details'),s=document.createElement('summary');
+  d.className='record14';s.title='記録の操作';
+  row.before(d);s.append(...row.children);d.append(s,actions);row.remove()
+ }
+ moneyLabel12()
+}
+function forecast14(block,rows){
+ const high=Math.max(0,...rows.map(r=>r.balance)),low=Math.min(0,...rows.map(r=>r.balance));
+ const span=high-low||1,axis=-low/span*100;
+ block.classList.add('bars14');
+ block.classList.toggle('stack12',rows.some(r=>Math.abs(r.balance)>=1000000));
+ rows.forEach(({date,balance},i)=>{
+  const b=document.createElement('button'),label=['今日','明日','明後日'][i];
+  b.type='button';b.dataset.forecast=date;b.onclick=()=>jumpToDay11(date);
+  b.innerHTML='<span class="bar14" aria-hidden="true"><i></i><b></b></span><span class="dayText12">'+label+'</span><strong>'+money(balance)+'</strong>';
+  b.querySelector('i').style.cssText='bottom:'+Math.max(0,axis+Math.min(0,balance)/span*100)+'%;height:'+Math.abs(balance)/span*100+'%';
+  b.querySelector('b').style.bottom=axis+'%';
+  b.title=budgetDate05(date)+' の明細';
+  block.append(b)
+ })
+}
+function init14(){
+ const make=([id,title,path])=>'<button type="button" data-tab="'+id+'">'+(path?'<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+path+'"/></svg>':'')+title+'</button>';
+ $('nav').innerHTML=routes14.map(make).join('')+'<details id="moreLinks14"><summary>その他</summary>'+moreRoutes14.map(make).join('')+'</details>';
+ $('nav').onclick=e=>{
+  const dest=e.target.closest('button[data-tab]')?.dataset.tab;
+  if(!dest)return;
+  if(dest===active&&!(dest==='home'&&document.body.classList.contains('input14')))setMenu12(false,true);
+  else show(dest)
+ };
+ $('more12').onclick=()=>setMenu12($('nav').hidden,true);
+ $('goHome14').onclick=()=>show('home');
+ document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!$('nav').hidden){e.preventDefault();setMenu12(false,true)}
+ });
+ const labels=['家計簿の切り替え・管理','デザイン・カテゴリー','文字サイズ・表示','ロック・暗号化','バックアップ・復元','このアプリについて'];
+ [...document.querySelectorAll('#settings > .panel')].forEach((p,i)=>fold14(p,labels[i]||p.querySelector('h3')?.textContent||'データ'));
+ for(const panel of document.querySelectorAll('#manualArea10 > .panel')){
+  const title=panel.querySelector('h3');if(title)fold14(panel,title.textContent)
+ }
+ fold14($('spreadList10'),'大きな買い物・臨時収入');
+ const fav=$('favList').closest('.panel');fold14(fav,'お気に入り・一括入力');
+ document.addEventListener('invalid',e=>{if(e.target.closest('#planBox10.basic14')&&!e.target.getClientRects().length)expandEditor14();reveal14(e.target)},true);
+ document.querySelector('.when14 summary').textContent='開始日　今日から';
+ $('begin11').addEventListener('change',()=>document.querySelector('.when14 summary').textContent='開始日　'+($('begin11').value==='first'?'今月1日から':'今日から'));
+ $('starterForm11').addEventListener('reset',()=>{
+  document.querySelector('.when14').open=false;
+  document.querySelector('.when14 summary').textContent='開始日　今日から'
+ })
+}
+
+// For single monthly totals, expose just their existing inputs. Expanding the
+// editor never converts or combines lines, and keeps form values in place.
+function editorView14(p){
+ const simple=!!state.plan10&&p.on&&p.kind==='month'&&!p.trip&&!p.annual&&!p.sync&&!p.periods11?.length&&
+  ['income','expense'].every(type=>{
+   const list=p.lines.filter(x=>x.type===type);
+   return list.length<=1&&list.every(x=>x.freq==='cycle'&&!x.from&&!x.to&&(!x.name||x.name===(type==='income'?'固定収入':'固定費')))
+  });
+ $('planBox10').classList.toggle('basic14',simple);
+ if(simple)$('planTitle10').textContent='毎月の金額';
+}
+function expandEditor14(){
+ $('planBox10').classList.remove('basic14');
+ $('planTitle10').textContent='計算条件を変更'
+}
+
 function eye12(){
  const hide=document.body.classList.contains('hide-money');
  moneyLabel12();
@@ -3328,30 +3733,15 @@ function eye12(){
 function moneyLabel12(){
  const masked=document.body.classList.contains('hide-money'),btn=$('amountButton12');
  if(btn)btn.setAttribute('aria-label',(masked?'金額は非表示':btn.textContent)+'、'+btn.dataset.action);
- document.querySelectorAll('#simple12 .money').forEach(el=>el.setAttribute('aria-hidden',String(masked)))
+ document.querySelectorAll('#simple12 .money,#recordList .money').forEach(el=>el.setAttribute('aria-hidden',String(masked)))
 }
 eye12();
-function closeStarter12(){
- $('setup12').hidden=true;
- $('start12').setAttribute('aria-expanded','false');
- $('start12').innerHTML='予算を設定する <span aria-hidden="true">›</span>'
-}
-$('start12').onclick=()=>{
- if(!canQuickRC())return;
- if(!$('setup12').hidden){closeStarter12();return}
- if($('starter11').hidden){openPlanner10(true);return}
- $('setup12').hidden=false;$('start12').setAttribute('aria-expanded','true');
- $('start12').textContent='設定を閉じる';
- focusQuickRC($('baseIn11'))
-};
-$('editBudget12').onclick=()=>{if(autoEnabled10())openPlanner10(true);else openBudget10()};
-function detail12(){
- if(!canQuickRC())return;
- $('details12').open=true;
- $('details12').scrollIntoView({block:'start'})
-}
+function closeStarter12(){$('setup12').hidden=true}
+$('start12').onclick=()=>{if(canQuickRC()){panel10='auto';show('budget')}};
+$('editBudget12').onclick=()=>show('budget');
+function detail12(){if(canQuickRC())show('facts14')}
 function homeBalance12({value,label,sub='',next=[],setup=false,negative=false,day=now(),auto=false}){
- const hero=$('overview12');
+ const hero=$('overview12');hero.classList.remove('error14');
  hero.classList.toggle('over12',!!negative);
  $('date12').textContent=budgetDate05(day);$('date12').dateTime=day;
  $('title12').textContent=label;
@@ -3372,6 +3762,8 @@ function homeBalance12({value,label,sub='',next=[],setup=false,negative=false,da
  block.hidden=!next.length||next.every(x=>x.balance===null);
  $('caption12').hidden=block.hidden;
  if(block.hidden)return moneyLabel12();
+ if(auto){forecast14(block,[{date:day,balance:value},...next]);moneyLabel12();return}
+ block.classList.remove('bars14');
  block.classList.toggle('stack12',next.some(r=>Math.abs(r.balance)>=10000000));
  next.forEach(({date,balance},i)=>{
   const part=document.createElement(auto?'button':'div');
@@ -3399,12 +3791,53 @@ function failedHome12(){
  $('amount12').replaceChildren();$('title12').textContent='予算設定をご確認ください';
  $('sub12').hidden=$('start12').hidden=$('forecast12').hidden=$('caption12').hidden=true;
  $('date12').textContent=budgetDate05(now());$('editBudget12').hidden=false;
- closeStarter12();$('details12').open=true
+ closeStarter12();$('editBudget12').textContent='予算設定へ';$('overview12').classList.add('error14')
 }
 
 
+init14();
 boot07();
 
 
 
+
+// Offline support is limited to the static distribution.
+;(()=>{
+ const version='v1-0-rc15-fa9cc3588930c414',line=document.getElementById('pwaState02');
+ if(!line)return;
+ const write=s=>{line.textContent=s};
+ const retry='オフラインの準備を確認できません。通信できる状態で再度開いてください。';
+ const update='更新があります。開いているタイムイズマネーをすべて閉じてから、もう一度開いてください。';
+ if(!window.isSecureContext||!/^https?:$/.test(location.protocol)||!('serviceWorker' in navigator)){
+  write('オフライン起動には、対応ブラウザでHTTPSから開いてください。');return
+ }
+ const sw=navigator.serviceWorker;
+ async function register(){
+  const reg=await sw.register('./sw.js',{scope:'./',updateViaCache:'none'});
+  let serial=0;
+  const watched=new WeakSet();
+  function observe(w){
+   if(!w||watched.has(w))return;
+   watched.add(w);w.addEventListener('statechange',refresh)
+  }
+  function refresh(){
+   const token=++serial;
+   observe(reg.installing);observe(reg.waiting);observe(reg.active);
+   if(reg.waiting&&reg.active){write(update);return}
+   if(reg.installing||reg.active?.state==='activating'){write('オフライン起動の準備中です。');return}
+   if(!reg.active){write(retry);return}
+   const mc=new MessageChannel();
+   const timer=setTimeout(()=>{if(serial===token)write(retry);mc.port1.close()},5000);
+   mc.port1.onmessage=({data})=>{
+    clearTimeout(timer);mc.port1.close();
+    if(serial===token)write(data===version?'オフラインで起動できます。':data?update:retry)
+   };
+   reg.active.postMessage('tim-check-static',[mc.port2])
+  }
+  reg.addEventListener('updatefound',refresh);
+  sw.addEventListener('controllerchange',refresh);
+  refresh()
+ }
+ register().catch(()=>write(retry))
+})();
 </script></body></html>
