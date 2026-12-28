@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; worker-src 'self'; connect-src 'none'; script-src 'sha256-gnEW7ukBAX/KkqIAzJE4Yj8dyKEhbmDiPFNcAdYYudA='; style-src 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="theme-color" content="#076fba">
+<link rel="icon" href="./icon-192.png">
+<title>起動ファイルの更新 ｜ タイムイズマネー</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:#182b32;font:16px/1.75 system-ui,sans-serif;padding:clamp(16px,6vw,64px) 16px}
+main{max-width:480px;margin:0 auto}header{display:flex;align-items:center;gap:.5em;font-size:1rem;font-weight:700;margin:0 0 18px 2px}
+img{border-radius:10px}section{background:white;border:1px solid #dce5e7;border-radius:20px;padding:clamp(20px,5vw,32px)}
+small{font-weight:700;color:#12675e}h1{font-size:clamp(1.3rem,5vw,1.65rem);line-height:1.45;margin:.3em 0}
+p{margin:10px 0 0}a,button{display:block;text-align:center;width:100%;margin-top:22px;padding:14px 8px;font:inherit;font-weight:700;text-decoration:none;background:#12675e;color:white;border:0;border-radius:12px;cursor:pointer}
+[hidden]{display:none}aside{margin:20px 6px;color:#485f68;font-size:.9rem}aside strong{color:#182b32}
+</style>
+</head>
+<body><main><header><img src="./icon-192.png" width="36" height="36" alt="">タイムイズマネー</header>
+<section><small>起動ファイルの更新</small><div role="status"><h1 id="title">RC17を確認中です</h1>
+<p id="msg">しばらくお待ちください。</p></div>
+<a id="open" href="./index.html" hidden>RC17を開く</a><button id="retry" type="button" hidden>もう一度確認する</button>
+<noscript>ブラウザのJavaScriptを有効にしてください。</noscript></section>
+<aside><strong>いつもの家計簿が見当たらない場合</strong><p>普段と同じブラウザか、ホーム画面のアイコンから開き直してください。保存先が異なることがあります。サイトデータやアプリは削除しないでください。</p></aside>
+</main><script>'use strict';
+const expected='v1-0-rc17-web-02c66d9d24507485',sw=navigator.serviceWorker;
+const get=id=>document.getElementById(id),retry=get('retry'),msg=get('msg'),title=get('title'),link=get('open');
+function see(w){
+ return new Promise(resolve=>{
+  const mc=new MessageChannel();
+  const end=value=>{clearTimeout(t);mc.port1.close();resolve(value)};
+  const t=setTimeout(()=>end(''),1800);
+  mc.port1.onmessage=e=>end(e.data);
+  try{w.postMessage('tim-check-static',[mc.port2])}catch{end('')}
+ })
+}
+let attempt=0;
+async function update(){
+ const step=++attempt;
+ retry.hidden=link.hidden=true;
+ title.textContent='RC17を確認中です';
+ msg.textContent='起動用ファイルを確認しています。';
+ const fail=note=>{
+  if(step!==attempt)return;
+  title.textContent='更新を確認できませんでした';
+  msg.textContent=note;retry.hidden=false
+ };
+ const note='通信できる状態で少し待ってから、もう一度お試しください。サイトデータの削除は不要です。';
+ if(!sw||!window.isSecureContext)return fail('普段お使いのブラウザで公開先のHTTPSアドレスを開いてください。');
+ const timer=setTimeout(()=>{fail(note);attempt++},22000);
+ try{
+  const reg=await sw.register('./sw.js',{scope:'./',updateViaCache:'none'});
+  if(step!==attempt)return;
+  if(reg.active&&!reg.installing&&!reg.waiting)await reg.update();
+  while(step===attempt){
+   const w=reg.active;
+   if(w&&w.state==='activated'&&sw.controller===w&&await see(w)===expected&&reg.active===w){
+    if(step!==attempt)return;
+    title.textContent='RC17を開けます';
+    msg.textContent='このブラウザで更新を確認しました。保存済みの家計簿には触れていません。';
+    link.hidden=false;return
+   }
+   if(reg.installing||reg.waiting)msg.textContent='公開ファイルの確認が終わるまでお待ちください。';
+   await new Promise(r=>setTimeout(r,240))
+  }
+ }catch{fail(note)}
+ finally{clearTimeout(timer)}
+}
+retry.onclick=update;
+update();
+</script></body></html>
