@@ -1,10 +1,10 @@
 // Static assets only. The application keeps all user data in browser storage.
 'use strict';
 const PREFIX='tim-shell:'+self.registration.scope+':';
-const VERSION='v1-0-rc18-web-9bd8373b42a0e320';
+const VERSION='v1-0-rc19-web-5a1e480dfced1a54';
 const CACHE=PREFIX+VERSION;
 const FILES={
-  "index.html": "15dc4ba3204b31770ea6fac7be1fc996b1d79e8449d1383cec1b960b941fbe29",
+  "index.html": "f3e079a1bc319465a52ab6d650f53c5cdbf72bc09885a484feac1835c4b01369",
   "manifest.webmanifest": "a52a017877182540dcd39145b2d643907c24e9e180345c3249f496d61eb742f6",
   "icon-192.png": "a13acab35928117dfc3f6b9983bc3867434142943c4ba51df52d588372cfdfb7",
   "icon-512.png": "e8910c3e38ed3ead8318ac5775ac826bfe1504fc71c7f06347f75e08819e0cb7"

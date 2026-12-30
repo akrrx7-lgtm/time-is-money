@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; worker-src 'self'; connect-src 'none'; script-src 'sha256-TToUYViss2Dq8VdeVOWrFRBxBCQDzy7a9NLwXBTRVx8='; style-src 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; worker-src 'self'; connect-src 'none'; script-src 'sha256-c/WjzGNpRNLhiUIRtlQlpaESSbt2Ana124Ymqv7fjq0='; style-src 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="theme-color" content="#076fba">
 <link rel="icon" href="./icon-192.png">
 <title>起動ファイルの更新 ｜ タイムイズマネー</title>
@@ -18,13 +18,13 @@ p{margin:10px 0 0}a,button{display:block;text-align:center;width:100%;margin-top
 </style>
 </head>
 <body><main><header><img src="./icon-192.png" width="36" height="36" alt="">タイムイズマネー</header>
-<section><small>起動ファイルの更新</small><div role="status"><h1 id="title">RC18を確認中です</h1>
+<section><small>起動ファイルの更新</small><div role="status"><h1 id="title">RC19を確認中です</h1>
 <p id="msg">しばらくお待ちください。</p></div>
-<a id="open" href="./index.html" hidden>RC18を開く</a><button id="retry" type="button" hidden>もう一度確認する</button>
+<a id="open" href="./index.html" hidden>RC19を開く</a><button id="retry" type="button" hidden>もう一度確認する</button>
 <noscript>ブラウザのJavaScriptを有効にしてください。</noscript></section>
 <aside><strong>いつもの家計簿が見当たらない場合</strong><p>普段と同じブラウザか、ホーム画面のアイコンから開き直してください。保存先が異なることがあります。サイトデータやアプリは削除しないでください。</p></aside>
 </main><script>'use strict';
-const expected='v1-0-rc18-web-9bd8373b42a0e320',sw=navigator.serviceWorker;
+const expected='v1-0-rc19-web-5a1e480dfced1a54',sw=navigator.serviceWorker;
 const get=id=>document.getElementById(id),retry=get('retry'),msg=get('msg'),title=get('title'),link=get('open');
 function see(w){
  return new Promise(resolve=>{
@@ -39,7 +39,7 @@ let attempt=0;
 async function update(){
  const step=++attempt;
  retry.hidden=link.hidden=true;
- title.textContent='RC18を確認中です';
+ title.textContent='RC19を確認中です';
  msg.textContent='起動用ファイルを確認しています。';
  const fail=note=>{
   if(step!==attempt)return;
@@ -57,7 +57,7 @@ async function update(){
    const w=reg.active;
    if(w&&w.state==='activated'&&sw.controller===w&&await see(w)===expected&&reg.active===w){
     if(step!==attempt)return;
-    title.textContent='RC18を開けます';
+    title.textContent='RC19を開けます';
     msg.textContent='このブラウザで更新を確認しました。保存済みの家計簿には触れていません。';
     link.hidden=false;return
    }
